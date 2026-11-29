@@ -11,32 +11,35 @@ on:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    # Replaces the search-index-latest release.
+    permissions:
+      contents: write
     steps:
       - name: Harden Runner
         uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2
         with:
           egress-policy: audit
       - name: Checkout
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        uses: actions/checkout@v4.4.0
 
       - name: Setup Go
-        uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
+        uses: actions/setup-go@v5.6.0
         with:
           go-version-file: cmd/go.mod
           cache-dependency-path: cmd/go.sum
 
       - name: Build indexgen
-        run: go build -o indexgen ./indexgen
+        run: go build -o ../bin/indexgen ./indexgen
         working-directory: cmd
 
       - name: Generate search index
-        run: ./cmd/indexgen -output ./search-index.tar.gz
+        run: ./bin/indexgen -docs ./docs -output ./search-index.mokuji
 
       - name: Upload artifact
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@v4.6.2
         with:
           name: search-index
-          path: search-index.tar.gz
+          path: search-index.mokuji
           retention-days: 90
 
       - name: Upload search index to Release
@@ -44,7 +47,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release delete search-index-latest --yes || true
-          gh release create search-index-latest ./search-index.tar.gz \
+          gh release create search-index-latest ./search-index.mokuji \
             --title "Search Index (Latest)" \
             --notes "Auto-generated search index for full-text search.
 

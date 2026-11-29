@@ -22,10 +22,10 @@ jobs:
         with:
           egress-policy: audit
       - name: Checkout
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        uses: actions/checkout@v4.4.0
 
       - name: Setup Go
-        uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
+        uses: actions/setup-go@v5.6.0
         with:
           go-version-file: cmd/go.mod
           cache-dependency-path: cmd/go.sum
@@ -33,36 +33,36 @@ jobs:
       - name: Build CLI
         run: |
           cd cmd
-          go build -o specgen .
+          go build -o ../bin/specgen .
 
       - name: Generate standard docs
         if: inputs.document_type == 'all' || inputs.document_type == 'standard'
         run: |
           rm -r ./docs/standard
-          ./cmd/specgen -type standard -output ./docs/standard
+          ./bin/specgen -type standard -output ./docs/standard
 
       - name: Generate procedure docs
         if: inputs.document_type == 'all' || inputs.document_type == 'procedure'
         run: |
           rm -r ./docs/procedure
-          ./cmd/specgen -type procedure -output ./docs/procedure
+          ./bin/specgen -type procedure -output ./docs/procedure
 
       - name: Build indexgen
-        run: go build -o indexgen ./indexgen
+        run: go build -o ../bin/indexgen ./indexgen
         working-directory: cmd
 
       - name: Generate search index
-        run: ./cmd/indexgen -output ./search-index.tar.gz
+        run: ./bin/indexgen -docs ./docs -output ./search-index.mokuji
 
       - name: Upload search index artifact
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@v4.6.2
         with:
           name: search-index
-          path: search-index.tar.gz
+          path: search-index.mokuji
           retention-days: 90
 
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7.0.11
+        uses: peter-evans/create-pull-request@v7.0.11
         with:
           commit-message: "docs: update generated documentation and search index"
           title: "docs: update generated documentation and search index"
