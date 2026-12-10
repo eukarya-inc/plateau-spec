@@ -1,0 +1,345 @@
+{
+  "title": "F.2.3.1  LOD0",
+  "path": "/plateaudocument02/tocF/tocF_02/_edbb427a-45d0-3d9d-a856-6d72bca162aa/_84f5f06e-6f27-8b15-448a-db8983335e53",
+  "content": [
+    {
+      "type": "mainTitle",
+      "content": {
+        "attrs": {
+          "accentColour": ""
+        },
+        "content": [
+          {
+            "text": "F.2.3.1\tLOD0",
+            "type": "text"
+          }
+        ],
+        "type": "mainTitle"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_38bd2b5b-7aad-015b-e1cc-22704b40c1d3@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "交通（徒歩道）モデル（LOD0）では、徒歩道の形状を線として表現する。このとき、線はネットワーク（徒歩道中心線）を基本とする。ただし、数値地形図との互換性を保つために、徒歩道縁を選択できる。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_2f1fb518-d3fc-86dd-7028-6422fbafdc47@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "LOD0においてネットワーク（徒歩道中心線）として表現する場合、gml:GeometrixComplexを用いて記述する。このとき、gml:GeomericComplexに含む幾何オブジェクトは、gml:LineStringとする。gml:GeometrixComplexに含まれるgml:LineString同士は交差してはならない。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "tableFigure",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_req_trk_3@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_d90eeb54-61fb-460b-b8ac-a28f016bc9ab@file:documents/002-v5/document.presentation.xml"
+            },
+            "content": [
+              {
+                "content": [
+                  {
+                    "text": "表",
+                    "type": "text"
+                  }
+                ],
+                "type": "span"
+              },
+              {
+                "text": " F-5 — ",
+                "type": "text"
+              },
+              {
+                "content": [
+                  {
+                    "text": "要件",
+                    "type": "text"
+                  }
+                ],
+                "type": "span"
+              },
+              {
+                "text": " F-3： LOD0 tran：Trackの交差禁止条件",
+                "type": "text"
+              }
+            ],
+            "type": "figCaption"
+          },
+          {
+            "attrs": {
+              "colWidths": []
+            },
+            "content": [
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part-unstable:th-3bf0f8b1-510f-4c93-9156-0e6a6952ba07@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "ID",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part-unstable:td-ff31576a-8f10-43ef-87f8-23a8a4cf125a@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "content": [
+                              {
+                                "text": "/req/trk/3",
+                                "type": "text"
+                              }
+                            ],
+                            "type": "code"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part-unstable:th-206432a6-f017-40aa-b503-4729eaeb9af9@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "主題",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part-unstable:td-d1c28a7c-6a4d-4fc4-a483-067daa5242c6@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "妥当な交通（徒歩道）データセットの要件",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part-unstable:th-b48eec18-e1b9-4f7f-88d2-0d1159bab3aa@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "分類",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part-unstable:td-dbd8bca0-bbbd-4c78-9755-e3bd6b7ad8e1@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "attrs": {
+                              "href": "urn:metanorma:doc-part:_req_trk@file:documents/002-v5/document.presentation.xml"
+                            },
+                            "content": [
+                              {
+                                "content": [
+                                  {
+                                    "text": "要件分類",
+                                    "type": "text"
+                                  }
+                                ],
+                                "type": "span"
+                              },
+                              {
+                                "text": " F-1：妥当な交通（徒歩道）オブジェクト",
+                                "type": "text"
+                              }
+                            ],
+                            "type": "resource_link"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part-unstable:th-d9a52745-a3ef-46f3-815d-45c57ca3a6d0@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "条文",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_9ccad68c-abfb-2284-ea2c-01b55b6555d9@file:documents/002-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "LOD0におけるtran:Trackの空間属性に含まれるgml:LineStringは互いに交差してはならない。",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              }
+            ],
+            "type": "table"
+          }
+        ],
+        "type": "tableFigure"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_50c5364f-cb4f-92e7-2666-b101f417bc03@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "なお、これは、一つの交通（徒歩道）オブジェクトに対して適用するものである。例えば、高架における上の徒歩道と下の徒歩道というように、異なる交通（徒歩道）オブジェクトの空間属性が交差することは許容する。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    }
+  ]
+}

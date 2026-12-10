@@ -1,53 +1,43 @@
 # B.3 幾何オブジェクト
 
-## B.3 幾何オブジェクト
+B.3	幾何オブジェクトB.3.1	gml:pos, gml:posListgml:posは直接座標、gml:posListは直接座標のリストの記述に用いる。
 
-## B.3.1 gml:pos, gml:posList
-
-gml:posは直接座標、gml:posListは直接座標のリストの記述に用いる。
-
-**表 B-4 — B-3: 座標値の空間参照系適合**
+**表  B-4 —  B-3：座標値の空間参照系適合**
 
 | ID | `/req/gm/3` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | gml:pos及びgml:posListに含まれる座標値は、この幾何オブジェクトを含むデータ製品に適用された空間参照系に適合しなければならない。 |
 
 gml:Envelopeの属性srsName座標で指定した空間参照系に基づく座標値を記述する。「日本測地系2011における経緯度座標系と東京湾平均海面を基準とする標高の複合座標参照系」の定義に従い、座標値は緯度、経度、標高の順列とし、それぞれを半角スペースで区切る。
 
 「日本測地系2011における経緯度座標系と東京湾平均海面を基準とする標高の複合座標参照系」は、水平方向の「日本測地系2011における経緯度座標系」と高さ方向の「東京湾平均海面を基準とする標高」との複合座標参照系である。このとき、水平方向である「日本測地系2011における経緯度座標系」（EPSGコード：6668）では、その軸が、緯度、経度の順序で定義されている
- （参照：  [https://epsg.org/crs_6668/JGD2011.html?sessionkey=avd2dpqnm9](https://epsg.org/crs_6668/JGD2011.html?sessionkey=avd2dpqnm9) ）。
+（参照：  [https://epsg.org/crs_6668/JGD2011.html?sessionkey=avd2dpqnm9](https://epsg.org/crs_6668/JGD2011.html?sessionkey=avd2dpqnm9) ）。
 そのため、座標値が緯度、経度、標高の順列となる。
 
-例1例2## B.3.2 gml:Point
+例 1例 2B.3.2	gml:Pointgml:Pointは、点を記述するための幾何オブジェクトである。gml:posによりその位置を示す座標値を記述する。gml:Pointは識別子をもち、これを構成要素とする曲線（gml:_Curve）が参照できる。
 
-gml:Pointは、点を記述するための幾何オブジェクトである。gml:posによりその位置を示す座標値を記述する。gml:Pointは識別子をもち、これを構成要素とする曲線（gml:_Curve）が参照できる。
+例B.3.3	gml:MultiPointgml:MultiPointは、点（gml:Point）の集まりを記述するための幾何オブジェクトである。gml:pointMemberにより構成する点を記述又は参照する。gml:MultiPointには、一つ以上の点が含まれていなくてはならない。
 
-例## B.3.3 gml:MultiPoint
+例B.3.4	gml:_Curve, gml:LineStringgml:_Curveは曲線を記述するために使用される幾何オブジェクトであり、gml:LineStringは、gml:_Curveを継承する幾何オブジェクトであり、折れ線を示す。
 
-gml:MultiPointは、点（gml:Point）の集まりを記述するための幾何オブジェクトである。gml:pointMemberにより構成する点を記述又は参照する。gml:MultiPointには、一つ以上の点が含まれていなくてはならない。
-
-例## B.3.4 gml:_Curve, gml:LineString
-
-gml:_Curveは曲線を記述するために使用される幾何オブジェクトであり、gml:LineStringは、gml:_Curveを継承する幾何オブジェクトであり、折れ線を示す。
-
-**表 B-5 — B-4: 曲線記述のためのgml:LineString使用**
+**表  B-5 —  B-4：曲線記述のためのgml：LineString使用**
 
 | ID | `/req/gm/4` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | データ製品に含まれる曲線の記述には、gml:_Curveの下位型であるgml:LineStringを使用する。 |
 
 GMLには、gml:_Curveを継承する下位型として、様々な曲線を記述する型が用意されているが、3D都市モデルでは下位型のうち、gml:LineStringのみを実装の対象とする。
 
-**表 B-6 — B-5: 妥当なgml:LineStringの条件**
+**表  B-6 —  B-5：妥当なgml：LineStringの条件**
 
 | ID | `/req/gm/5` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | 妥当なgml:LineStringは、以下を満たさなければならない。 |
 | A | gml:LineStringを構成する点を、以下のいずれかの方法により記述する。gml:pos又はgml:pointPropertyの順列で構成する。gml:posListを用いて記述する。このとき、gml:posListには2点以上の座標値が含まれてなければならず、すべての座標値には同じ空間参照系が適用されなければならない。 |
 | B | gml:LineStringを構成する点の座標値は、始点と終点が一致する場合を除き、一意とする。 |
@@ -57,16 +47,14 @@ gml:LineStringは、2点以上の点から構成され、それらの点の順�
 
 ![Image](images/tocB_03_img001.png)
 
-## B.3.5 gml:LinearRing
+B.3.5	gml:LinearRinggml:LinearRingは、輪を記述するための幾何オブジェクトである。
 
-gml:LinearRingは、輪を記述するための幾何オブジェクトである。
-
-**表 B-7 — B-6: gml:LinearRingの妥当性条件**
+**表  B-7 —  B-6： gml：LinearRingの妥当性条件**
 
 | ID | `/req/gm/6` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | 妥当なgml:LinearRingは、以下を満たさなければならない。 |
 | A | 3点以上の順列から構成され、始点と終点が一致する。 |
 | B | gml:LinearRingを構成する全ての点は、始点と終点を除き、一致しない。 |
@@ -76,46 +64,44 @@ gml:LinearRingは、平面を示すgml:Polygonの外周や内周として使用�
 
 ![Image](images/tocB_03_img002.png)
 
-## B.3.6 gml:_Surface, gml:Polygon
+B.3.6	gml:_Surface, gml:Polygongml:_Surfaceは曲面を記述するために使用される幾何オブジェクトである。gml:Polygonは、gml:_Surfaceを継承する幾何オブジェクトであり、多角形を示す。
 
-gml:_Surfaceは曲面を記述するために使用される幾何オブジェクトである。gml:Polygonは、gml:_Surfaceを継承する幾何オブジェクトであり、多角形を示す。
-
-**表 B-8 — B-7: 曲面記述のためのgml:Polygon使用**
+**表  B-8 —  B-7：曲面記述のためのgml：Polygon使用**
 
 | ID | `/req/gm/7` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | データ製品に含まれる曲面の記述には、gml:_Surfaceの下位型であるgml:Polygonを使用することを原則とする。 |
 
 GMLには、gml:_Surfaceを継承する下位型として、様々な曲面を記述する型が用意されているが、3D都市モデルでは下位型のうち、gml:Polygonを使用する。ただし地形のように、面的な広がりを有する地物型には、gml:TriangulatedSurface及びこの下位型を使用してよい。
 
-**表 B-9 — B-8: gml:Polygonの外周と内周の関係**
+**表  B-9 —  B-8： gml：Polygonの外周と内周の関係**
 
 | ID | `/req/gm/8` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | gml:Polygonは一個の外周を必ずもち、また、0個以上複数個の内周をもってもよい。内周がある場合は、外周と内周とは同じ平面上に存在しなければなければならない。 |
 
 gml:Polygonは、一個の外周をもち、また、0個以上の内周をもってもよい。外周及び内周はgml:LinearRingで記述される。gml:Polygonを構成する全ての点は同じ平面上に存在しなければならず、ゆがみやねじれがあってはならない。
 
-**表 B-10 — B-9: gml:Polygonの向きと頂点の順列**
+**表  B-10 —  B-9： gml：Polygonの向きと頂点の順列**
 
 | ID | `/req/gm/9` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | 外周の頂点の順列がgml:Polygonの向き（法線）を決める。頂点の順列が左回りのgml:Polygonは正の向きとなる。 |
 
 ![Image](images/tocB_03_img003.png)
 
-**表 B-11 — B-10: gml:Polygonの妥当性条件**
+**表  B-11 —  B-10： gml：Polygonの妥当性条件**
 
 | ID | `/req/gm/10` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | 妥当なgml:Polygonは、以下を満たさなければならない。 |
 | A | 内周が、外周に完全に含まれている。 |
 | B | 内周が他の内周と重なっておらず、他の内周に包含されてもいない。 |
@@ -125,9 +111,7 @@ gml:Polygonは、一個の外周をもち、また、0個以上の内周をも�
 
 ![Image](images/tocB_03_img004.png)
 
-## B.3.7 gml:OrientableSurface
-
-gml:OrientableSurfaceは、向きをもつ曲面（有向曲面）である。属性orientationは曲面の向きを示し、gml:baseSurfaceは元とする曲面を参照する。
+B.3.7	gml:OrientableSurfacegml:OrientableSurfaceは、向きをもつ曲面（有向曲面）である。属性orientationは曲面の向きを示し、gml:baseSurfaceは元とする曲面を参照する。
 
 orientationの値が“+”となる場合は、元の曲面と同じ向きであることを示し、値が“-”の場合は、これは元の向きと反対の向きであることを示す。つまり、元の曲面（orientation=“+”）と反対の向きの曲面（orientation=“-”）は、表裏の関係にある。
 
@@ -135,61 +119,55 @@ gml:OrientableSurfaceは、接する複数の立体（gml:Solid）の境界を�
 
 ![Image](images/tocB_03_img005.png)
 
-例えば、図B-5に示すような立体Solid1とSolid2があったとする。これら二つの立体は、曲面Poly1を境界として接している。ここで、立体の境界となる曲面の向きは、常に、立体の内部から離れる向き（外側）を向いていなければならない。このとき、Poly1の向きがSolid1に対して外側に向いているとすると、Solid2にとっては内側を向いていることになる。そのため、Solid2の境界となる曲面として、Poly1と同じ位置に、反対の向き（Solid2とって外側の向き）となる曲面が必要となる。gml:OrientableSurfaceはこのような場合に使用する。Solid2を構成する外側境界である有向曲面OrientableSurface2は、gml:baseSurfaceによりPoly1を参照し、向きが反対（orientation=“-”）となる。
+例えば、図 B-5に示すような立体Solid1とSolid2があったとする。これら二つの立体は、曲面Poly1を境界として接している。ここで、立体の境界となる曲面の向きは、常に、立体の内部から離れる向き（外側）を向いていなければならない。このとき、Poly1の向きがSolid1に対して外側に向いているとすると、Solid2にとっては内側を向いていることになる。そのため、Solid2の境界となる曲面として、Poly1と同じ位置に、反対の向き（Solid2とって外側の向き）となる曲面が必要となる。gml:OrientableSurfaceはこのような場合に使用する。Solid2を構成する外側境界である有向曲面OrientableSurface2は、gml:baseSurfaceによりPoly1を参照し、向きが反対（orientation=“-”）となる。
 
-## B.3.8 gml:MultiSurface
+B.3.8	gml:MultiSurfacegml:MultiSurfaceは、曲面の集合体を記述するための幾何オブジェクトである。構成要素となる曲面は、重なっていたり、離れていたりしてもよい。また、構成要素となる曲面の向きに制約はない。
 
-gml:MultiSurfaceは、曲面の集合体を記述するための幾何オブジェクトである。構成要素となる曲面は、重なっていたり、離れていたりしてもよい。また、構成要素となる曲面の向きに制約はない。
+B.3.9	gml:CompositeSurfacegml:CompositeSurfaceは、合成曲面を記述するための幾何オブジェクトである。gml:MultiSurfaceと同様に、一個以上の曲面の集まりであるが、gml:MultiSurfaceとは異なり、以下を満たさなければならない。
 
-## B.3.9 gml:CompositeSurface
-
-gml:CompositeSurfaceは、合成曲面を記述するための幾何オブジェクトである。gml:MultiSurfaceと同様に、一個以上の曲面の集まりであるが、gml:MultiSurfaceとは異なり、以下を満たさなければならない。
-
-**表 B-12 — B-11: gml:CompositeSurfaceの妥当性条件**
+**表  B-12 —  B-11： gml：CompositeSurfaceの妥当性条件**
 
 | ID | `/req/gm/11` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | 妥当なgml:CompositeSurfaceは、以下を満たさなければならない。 |
 | A | 構成要素となる曲面が連続しており、全体として一個の曲面を構成する。 |
 
 ![Image](images/tocB_03_img006.png)
 
 gml:CompositeSurfaceの構成要素は、gml:_Surfaceを継承する幾何オブジェクトのみであり、
- gml:MultiSurfaceはその構成要素とはなりえないことに注意すること。 
+ gml:MultiSurfaceはその構成要素とはなりえないことに注意すること。
 これは、gml:MultiSurfaceがgml:_Surfaceを継承していないからである。
 
-## B.3.10 gml:Solid
+B.3.10	gml:Solidgml:Solidは、立体を記述するための幾何オブジェクトである。
 
-gml:Solidは、立体を記述するための幾何オブジェクトである。
-
-**表 B-13 — B-12: 立体記述のためのgml:Solid使用**
+**表  B-13 —  B-12：立体記述のためのgml：Solid使用**
 
 | ID | `/req/gm/12` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | データ製品に含まれる立体の記述には、gml:Solidを使用する。 |
 
 CityGMLでは、立体を記述するための幾何オブジェクトとして、gml:Solidとこれの集まりであるgml:CompositeSolidが存在する。しかしながら、gml:CompositeSolidに対応するソフトウェアが現時点ではないことから、3D都市モデルでは、gml:Solidを使用する。
 
-**表 B-14 — B-13: gml:Solidの外側境界と内側境界**
+**表  B-14 —  B-13： gml：Solidの外側境界と内側境界**
 
 | ID | `/req/gm/13` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | gml:Solidは一個の外側境界を必ずもち、また、0個以上複数個の内側境界をもってもよい。 |
 
 gml:Solidは、外側境界（殻）を必ずもたなければならない。また、その内部にも境界をもつこともできる。
 
-**表 B-15 — B-14: gml:Solidの妥当性条件**
+**表  B-15 —  B-14： gml：Solidの妥当性条件**
 
 | ID | `/req/gm/14` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | 妥当なgml:Solidは、以下を満たさなければならない。 |
 | A | gml:Solidの境界を構成する曲面が、自己交差していない。 |
 | B | gml:Solidは閉じている（水密である）。 |
@@ -205,47 +183,41 @@ gml:Solidは、外側境界（殻）を必ずもたなければならない。�
 
 立体を構成する境界となる曲面の向きは、立体の内部から離れる方向を向いていなければならない。
 
-## B.3.11 gml:Triangle
+B.3.11	gml:Trianglegml:Triangleは、三角形を記述するための幾何オブジェクトである。この幾何オブジェクトは、gml:TriangulatedSurfaceを構成するために用いる。
 
-gml:Triangleは、三角形を記述するための幾何オブジェクトである。この幾何オブジェクトは、gml:TriangulatedSurfaceを構成するために用いる。
-
-**表 B-16 — B-15: gml:Triangleの外周と内周の制約**
+**表  B-16 —  B-15： gml：Triangleの外周と内周の制約**
 
 | ID | `/req/gm/15` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | gml:Triangleは、4点（ただし、始点と終点は一致する）のみからなる外周を有する。内周をもってはならない。 |
 
-## B.3.12 gml:TriangulatedSurface
+B.3.12	gml:TriangulatedSurfacegml:TriangulatedSurfaceは、複数の三角形だけから構成した合成曲面（gml:CompositeSurface）を記述するための幾何オブジェクトである。
 
-gml:TriangulatedSurfaceは、複数の三角形だけから構成した合成曲面（gml:CompositeSurface）を記述するための幾何オブジェクトである。
-
-**表 B-17 — B-16: gml:TriangulatedSurfaceの構成要素**
+**表  B-17 —  B-16： gml：TriangulatedSurfaceの構成要素**
 
 | ID | `/req/gm/16` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | gml:TrianglatedSurfaceは、gml:Triangleのみをその構成要素とする。 |
 
 gml:TriangulatedSurfaceは、閉じておらず、境界をもつことができる。どのように三角形分割するかの制約はもたない。ここでの「閉じていない」とは、立体の境界のような「殻」にはなっていないという意味である。
 
-## B.3.13 gml:Tin
-
-gml:Tinは、不規則三角網と呼ばれ、三点以上の制御点（gml:controlPoint）が隣接する複数の三角形を構成し、それぞれが小平面分を形成する幾何オブジェクトである。gml:TriangulatedSurfaceとは異なり、明示的な三角形は保持しない。
+B.3.13	gml:Tingml:Tinは、不規則三角網と呼ばれ、三点以上の制御点（gml:controlPoint）が隣接する複数の三角形を構成し、それぞれが小平面分を形成する幾何オブジェクトである。gml:TriangulatedSurfaceとは異なり、明示的な三角形は保持しない。
 
 gml:Tinは、ドローネアルゴリズム又はこれに抑止線、傾斜変換線及び三角形の最大辺長に対する考慮を補った同様のアルゴリズムを使用した三角網である。
 
-**表 B-18 — B-17: gml:Tinの制御点と三角形の条件**
+**表  B-18 —  B-17： gml：Tinの制御点と三角形の条件**
 
 | ID | `/req/gm/17` |
 | --- | --- |
 | 主題 | 妥当な幾何オブジェクトの要件 |
-| 分類 | 要件分類B-1: 妥当な幾何オブジェクト |
+| 分類 | 要件分類 B-1：妥当な幾何オブジェクト |
 | 条文 | gml:Tinの制御点は、必ず三点以上を含まなければならない。また、制御点から構成される三角形の頂点を通過する円は、他の三角形の頂点を含んではならない。 |
 
-gml:Tinはアルゴリズムを使用し三角形が形成されるため、これを実装するアプリケーションソフトウェアによって異なる三角形が形成される可能性がある（図B-9）。
+gml:Tinはアルゴリズムを使用し三角形が形成されるため、これを実装するアプリケーションソフトウェアによって異なる三角形が形成される可能性がある（図 B-9）。
 これは、gml:TriangulatedSurfaceを使用し、明示的に三角形を保持することで回避できる。
 
 ![Image](images/tocB_03_img009.png)

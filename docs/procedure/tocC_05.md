@@ -1,21 +1,19 @@
 # C.5 bldg:_BoundarySurface
 
-## C.5 bldg:_BoundarySurface
-
-bldg:_BoundarySurfaceは、建築物（bldg:Building）や建築物の部分（bldg:BuildingPart）、建築物付属物（bldg:BuildingInstallation）の屋根、外壁等の境界面、また部屋（bldg:Room）及び建築物屋内付属物（bldg:IntBuildingInstallation）の天井や床等の境界面を構成する地物型である。LOD2、LOD3及びLOD4の建築物を作成する際に使用される。
+C.5	bldg:_BoundarySurfacebldg:_BoundarySurfaceは、建築物（bldg:Building）や建築物の部分（bldg:BuildingPart）、建築物付属物（bldg:BuildingInstallation）の屋根、外壁等の境界面、また部屋（bldg:Room）及び建築物屋内付属物（bldg:IntBuildingInstallation）の天井や床等の境界面を構成する地物型である。LOD2、LOD3及びLOD4の建築物を作成する際に使用される。
 この地物型は抽象地物であり、実装においては、この下位型の具象となる地物型を使用する。
 
-**表 C-32 — C-21: bldg:_BoundarySurfaceの種類**
+**表  C-32 —  C-21： bldg：_BoundarySurfaceの種類**
 
 | ID | `/req/bldg/21` |
 | --- | --- |
 | 主題 | 妥当な建築物データセットの要件 |
-| 分類 | 要件分類C-1: 妥当な建築物オブジェクト作成 |
+| 分類 | 要件分類 C-1：妥当な建築物オブジェクト作成 |
 | 条文 | bldg:_BoundarySurfaceは、屋根面（bldg:RoofSurface）、外壁面（bldg:WallSurface）、底面（bldg:GroundSurface）、外部天井面（bldg:OuterCeilingSurface）、外部床面（bldg:OuterFloorSurface）、閉鎖面（bldg:ClosureSurface）、天井面（bldg:CeilingSurface）、床面（bldg:FloorSurface）及び内壁面（bldg:InteriorSurface）のいずれかとなる。 |
 
-CityGMLでは、建築物や建築物付属物の境界面としてbldg:_BoundarySurfaceの下位型となる地物型が用意されている。このうち、屋外の境界面の記述に使用できるのは、屋根面、外壁面、底面、外部天井面、外部床面又は閉鎖面である（表C-33、図C-23）。
+CityGMLでは、建築物や建築物付属物の境界面としてbldg:_BoundarySurfaceの下位型となる地物型が用意されている。このうち、屋外の境界面の記述に使用できるのは、屋根面、外壁面、底面、外部天井面、外部床面又は閉鎖面である（表 C-33、図 C-23）。
 
-**表 C-33 — bldg:_BoundarySurfaceの下位型**
+**表  C-33 — bldg:_BoundarySurfaceの下位型**
 
 | _BoundarySurfaceの下位型 | 意味 | 説明 |
 | --- | --- | --- |
@@ -31,54 +29,42 @@ CityGMLでは、建築物や建築物付属物の境界面としてbldg:_Boundar
 
 ![Image](images/tocC_05_img001.png)
 
-## C.5.1 境界面の空間属性
+C.5.1	境界面の空間属性要件bldg-11で示したように、屋根、外壁等の境界面となる地物型の空間属性（面）は、建築物の立体を構成する境界面に一致する。
 
-要件bldg-11で示したように、屋根、外壁等の境界面となる地物型の空間属性（面）は、建築物の立体を構成する境界面に一致する。
-
-**表 C-34 — C-22: 境界面の幾何オブジェクト参照条件**
+**表  C-34 —  C-22：境界面の幾何オブジェクト参照条件**
 
 | ID | `/req/bldg/22` |
 | --- | --- |
 | 主題 | 妥当な建築物データセットの要件 |
-| 分類 | 要件分類C-1: 妥当な建築物オブジェクト作成 |
+| 分類 | 要件分類 C-1：妥当な建築物オブジェクト作成 |
 | 条文 | 境界面の空間属性を構成する幾何オブジェクトは、建築物の立体を構成する境界面として参照されなければならない。 |
 
-## C.5.2 境界面の下位型
+C.5.2	境界面の下位型C.5.2.1	bldg:RoofSurfacebldg:RoofSurfaceは、屋根を記述するために使用する地物型である。
 
-## C.5.2.1 bldg:RoofSurface
+C.5.2.2	bldg:WallSurfacebldg:WallSurfaceは、外壁面を記述するために使用する地物型である。
 
-bldg:RoofSurfaceは、屋根を記述するために使用する地物型である。
-
-## C.5.2.2 bldg:WallSurface
-
-bldg:WallSurfaceは、外壁面を記述するために使用する地物型である。
-
-**表 C-35 — C-23: 外壁面の分割記述方法**
+**表  C-35 —  C-23：外壁面の分割記述方法**
 
 | ID | `/req/bldg/23` |
 | --- | --- |
 | 主題 | 妥当な建築物データセットの要件 |
-| 分類 | 要件分類C-1: 妥当な建築物オブジェクト作成 |
+| 分類 | 要件分類 C-1：妥当な建築物オブジェクト作成 |
 | 条文 | 方位が異なっていたり、構造上分割されたりする外壁面は、それぞれをbldg:WallSurfaceとして分けて記述する。 |
 
-bldg:WallSurfaceの空間属性（bldg:lod2MultiSurface）の型はgml:MultiSurface（曲面の集まり）である。そのため、一棟の建築物の全ての外壁面を一つのgml:MultiSurfaceとして記述することは幾何オブジェクトとしては間違いではない。ただし、一棟の建築物の全ての外壁面を一つの外壁面として記述することが、LOD3以上のデータとの連携や他のユースケースへの活用の支障になると想定されるため、標準製品仕様書では一棟の建築物の外壁面を、方位等により区分し、それぞれをbldg:WallSurfaceとして記述することとしている（図C-24）。
+bldg:WallSurfaceの空間属性（bldg:lod2MultiSurface）の型はgml:MultiSurface（曲面の集まり）である。そのため、一棟の建築物の全ての外壁面を一つのgml:MultiSurfaceとして記述することは幾何オブジェクトとしては間違いではない。ただし、一棟の建築物の全ての外壁面を一つの外壁面として記述することが、LOD3以上のデータとの連携や他のユースケースへの活用の支障になると想定されるため、標準製品仕様書では一棟の建築物の外壁面を、方位等により区分し、それぞれをbldg:WallSurfaceとして記述することとしている（図 C-24）。
 
 ![Image](images/tocC_05_img002.png)
 
-## C.5.2.3 bldg:GroundSurface
-
-bldg:GroundSurfaceは、底面を記述するために使用する地物型である。LOD2で底面を記述する場合に、
-その高さは、 図C-25に示す二つの方法のいずれかにより決定する。建築物に地階が存在し、その最も低い高さが得られる場合にはその高さを使用する。高さの情報が得られない場合には、bldg:GroundSurfaceの水平位置と地形モデルとの交線上で最も低い高さを取得し、この値を使用する。
+C.5.2.3	bldg:GroundSurfacebldg:GroundSurfaceは、底面を記述するために使用する地物型である。LOD2で底面を記述する場合に、
+その高さは、図 C-25に示す二つの方法のいずれかにより決定する。建築物に地階が存在し、その最も低い高さが得られる場合にはその高さを使用する。高さの情報が得られない場合には、bldg:GroundSurfaceの水平位置と地形モデルとの交線上で最も低い高さを取得し、この値を使用する。
 
 ![Image](images/tocC_05_img003.png)
 
-## C.5.2.4 bldg:OuterFloorSurface
-
-bldg:OuterFloorSurfaceは、屋根以外の上向きの面を記述するために使用する地物型である。テラスや屋外に存在する階段（踊り場を含む）等がこれに該当する。屋外における歩行者のナビゲーションのように、人が通行可能な範囲を必要とするユースケースにおいて適用できる。
+C.5.2.4	bldg:OuterFloorSurfacebldg:OuterFloorSurfaceは、屋根以外の上向きの面を記述するために使用する地物型である。テラスや屋外に存在する階段（踊り場を含む）等がこれに該当する。屋外における歩行者のナビゲーションのように、人が通行可能な範囲を必要とするユースケースにおいて適用できる。
 
 ![Image](images/tocC_05_img004.png)
 
-また、競技場や野球場等の屋外の観覧席もbldg:OuterFloorSurfaceに該当する（図C-27）。
+また、競技場や野球場等の屋外の観覧席もbldg:OuterFloorSurfaceに該当する（図 C-27）。
 
 ![Image](images/tocC_05_img005.png)
 
@@ -86,16 +72,12 @@ LOD2 で屋外の階段をbldg:OuterFloorSurfaceを用いて記述する場合�
 
 ![Image](images/tocC_05_img006.png)
 
-## C.5.2.5 bldg:OuterCeillingSurface
-
-bldg:OuterCeillingSurfaceは、張り出した部分の裏側のように、屋外に存在する天井部分の面を記述するために使用する地物型である。
+C.5.2.5	bldg:OuterCeillingSurfacebldg:OuterCeillingSurfaceは、張り出した部分の裏側のように、屋外に存在する天井部分の面を記述するために使用する地物型である。
 
 ![Image](images/tocC_05_img007.png)
 
-## C.5.2.6 bldg:ClosureSurface
-
-bldg:ClosureSurfaceは、仮想的に作成した境界面である。通常、建築物の出入り口等の穴があった場合に、その内部を記述せず、仮想的な面を作成することで立体の境界を閉じるために使用する
- （ 図C-30、図C-32）。また、用途が異なる等により一棟の建築物を部分（bldg:BuildingPart）に分ける場合にその境界となる面を建築物の立体の境界面として使用するために仮想的な面が必要となる場合にも、このbldg:ClosureSurfaceを使用する（図C-31）。
+C.5.2.6	bldg:ClosureSurfacebldg:ClosureSurfaceは、仮想的に作成した境界面である。通常、建築物の出入り口等の穴があった場合に、その内部を記述せず、仮想的な面を作成することで立体の境界を閉じるために使用する
+（図 C-30、図 C-32）。また、用途が異なる等により一棟の建築物を部分（bldg:BuildingPart）に分ける場合にその境界となる面を建築物の立体の境界面として使用するために仮想的な面が必要となる場合にも、このbldg:ClosureSurfaceを使用する（図 C-31）。
 例えば、浸水時に、地下街等に水が流入することを想定したシミュレーションを行うような場合には、bldg:ClosureSurfaceを適用できる。
 
 ![Image](images/tocC_05_img008.png)
@@ -104,44 +86,36 @@ bldg:ClosureSurfaceは、仮想的に作成した境界面である。通常、�
 
 ![Image](images/tocC_05_img010.png)
 
-## C.5.2.7 bldg:CeilingSurface
+C.5.2.7	bldg:CeilingSurfacebldg:CeilingSurfaceは、部屋など構造物内部の上側（天井）の面である。立体として構成する部屋（bldg:Room）の境界面のうち、上側の面を指す。
 
-bldg:CeilingSurfaceは、部屋など構造物内部の上側（天井）の面である。立体として構成する部屋（bldg:Room）の境界面のうち、上側の面を指す。
-
-図C-33は、部屋を外から見た例である。部屋の立体を構成する境界面のうち、上側の面が天井面となる。
+図 C-33は、部屋を外から見た例である。部屋の立体を構成する境界面のうち、上側の面が天井面となる。
  bldg:CeilingSurfaceの法線ベクトルは下向き（部屋の内側に向く方向が正）となる。
 
 ![Image](images/tocC_05_img011.png)
 
-## C.5.2.8 bldg:FloorSurface
-
-bldg:FloorSurfaceは、建物の内部空間の各階下面（床）に位置する面である。立体として構成する部屋（bldg:Room）の境界面のうち、下側の面（床面）を指す（図C-34）。
+C.5.2.8	bldg:FloorSurfacebldg:FloorSurfaceは、建物の内部空間の各階下面（床）に位置する面である。立体として構成する部屋（bldg:Room）の境界面のうち、下側の面（床面）を指す（図 C-34）。
 なお、bldg:FloorSurfaceの法線ベクトルは上向き（部屋の内側に向く方向が正）となる。
 
 ![Image](images/tocC_05_img012.png)
 
-## C.5.2.9 bldg:InteriorWallSurface
-
-bldg:InteriorWallSurfaceは、建築物の内側に向いた内壁又は仕切りの面である。部屋（bldg:Room）の立体を構成する垂直方向の境界面となる（図C-35）。
+C.5.2.9	bldg:InteriorWallSurfacebldg:InteriorWallSurfaceは、建築物の内側に向いた内壁又は仕切りの面である。部屋（bldg:Room）の立体を構成する垂直方向の境界面となる（図 C-35）。
 
 ![Image](images/tocC_05_img013.png)
 
-## C.5.2.10 境界面の区分
-
-建築物のLOD2及びLOD3において、境界面として使用可能な地物型が異なることに注意すること（C.2.2参照）。
- LOD2及びLOD3では、建築物（bldg:Building）の境界面をbldg:RoofSurface（屋根面： C.5.2.1）、bldg:WallSurface（外壁面：C.5.2.2）、bldg:GroundSurface（底面：C.5.2.3）に区分することを基本とする。
+C.5.2.10	境界面の区分建築物のLOD2及びLOD3において、境界面として使用可能な地物型が異なることに注意すること（C.2.2参照）。
+ LOD2及びLOD3では、建築物（bldg:Building）の境界面をbldg:RoofSurface（屋根面：C.5.2.1）、bldg:WallSurface（外壁面：C.5.2.2）、bldg:GroundSurface（底面：C.5.2.3）に区分することを基本とする。
 
 ![Image](images/tocC_05_img014.png)
 
 ただし、ユースケースで必要な場合には、境界面の区分にbldg:OuterFloorSurface（屋外床面：C.5.2.4）及びbldg:ClosureSurface（閉鎖面：C.5.2.6）を使用できる。また、LOD3ではbldg:OuterCeilingSurface（屋外天井面：C.5.2.5）を使用できる。
 
-bldg:OuterFloorSurface（屋外床面）は、bldg:RoofSurfaceの代替として使用できる。建築物を構成する境界面のうち、上を向いている面は、bldg:RoofSurfaceとなるが、屋上のように、人が滞留可能な面と屋根面とを区別したい場合はbldg:OuterFloorSurfaceを使用し、これを区分する。図C-37に例を示す。
+bldg:OuterFloorSurface（屋外床面）は、bldg:RoofSurfaceの代替として使用できる。建築物を構成する境界面のうち、上を向いている面は、bldg:RoofSurfaceとなるが、屋上のように、人が滞留可能な面と屋根面とを区別したい場合はbldg:OuterFloorSurfaceを使用し、これを区分する。図 C-37に例を示す。
 
 ![Image](images/tocC_05_img015.png)
 
 bldg:OuterFloorSurfaceとして取得しない場合は、bldg:RoofSurfaceとして取得する。
 
-bldg:OuterCeilingSurface（屋外天井面）は、bldg:WallSurfaceの代替として使用できる。bldg:OuterCeilingSurfaceはbldg:WallSurfaceのうち下向きの面であり、天井の機能を有する面、これを区別したい場合に適用する。図C-38に例を示す。
+bldg:OuterCeilingSurface（屋外天井面）は、bldg:WallSurfaceの代替として使用できる。bldg:OuterCeilingSurfaceはbldg:WallSurfaceのうち下向きの面であり、天井の機能を有する面、これを区別したい場合に適用する。図 C-38に例を示す。
 
 ![Image](images/tocC_05_img016.png)
 

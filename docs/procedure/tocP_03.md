@@ -1,8 +1,6 @@
 # P.3 リンクとなる地物型
 
-## P.3 リンクとなる地物型
-
-地下埋設物のネットワークのリンクとなる地物型には、ケーブル（uro:Cable）、管路（uro:Pipe）及びこれらを格納する保護設備（uro:Duct）がある。
+P.3	リンクとなる地物型地下埋設物のネットワークのリンクとなる地物型には、ケーブル（uro:Cable）、管路（uro:Pipe）及びこれらを格納する保護設備（uro:Duct）がある。
 
 これらの地物型は、属性としてリンクの開始ノードであるstartNodeとリンクの終了ノードであるendNodeを属性としてもつ。管路やケーブルのノードとは、uro:UtilityNodeとこれを格納するuro:UtilityNodeContainerを継承する地物型である。属性startNodeと属性endNodeには、ノードとなる地物の識別子を入力する。この識別子は、都市設備の位置や識別に関するデータ型であるuro:frnFacilityIdAttributeの属性idの値とする。
 

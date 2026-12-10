@@ -3,22 +3,25 @@
   "path": "/plateaudocument/toc1/toc1_05",
   "content": [
     {
-      "type": "title",
+      "type": "mainTitle",
       "content": {
+        "attrs": {
+          "accentColour": ""
+        },
         "content": [
           {
             "text": "1.5\t用語と定義",
             "type": "text"
           }
         ],
-        "type": "title"
+        "type": "mainTitle"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_b07c1a39-b967-5d1e-bee5-cc41ba3f27f4"
+          "resourceID": "urn:metanorma:doc-part:_b07c1a39-b967-5d1e-bee5-cc41ba3f27f4@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -40,10 +43,10 @@
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-_3D__x90fd___x5e02___x30e2___x30c7___x30eb_"
+          "resourceID": "urn:metanorma:doc-part:term-_D都市モデル@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -53,60 +56,46 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-332a68c8-b4ce-4b31-9102-96c9faa16366@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
                 "content": [
                   {
-                    "text": "3D",
+                    "text": "3D都市モデル",
                     "type": "text"
                   }
                 ],
                 "type": "strong"
-              },
-              {
-                "content": [
-                  {
-                    "text": "都市モデル",
-                    "type": "text"
-                  }
-                ],
-                "type": "span"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_e2f10194-ad93-8b1b-38a6-a861c44c5258@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_e2f10194-ad93-8b1b-38a6-a861c44c5258"
-                },
-                "content": [
-                  {
-                    "text": "都市空間の地物及び属性を都市スケールで3次元的に再現したCityGML形式のデータ。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "都市空間の地物及び属性を都市スケールで3次元的に再現したCityGML形式のデータ。",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-BIM__xff08_Building-Information-Modeling__xff09_"
+          "resourceID": "urn:metanorma:doc-part:term-BIM_Building-Information-Modeling_@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -116,11 +105,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-6a95366a-30c9-49e5-a429-ee482842fed4@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -133,62 +122,57 @@
                 "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_7f971201-27ef-9df3-91bb-7382fbd10cca@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_7f971201-27ef-9df3-91bb-7382fbd10cca"
-                },
-                "content": [
-                  {
-                    "text": "コンピュータ上に作成した主に三次元の形状情報に加え、室等の名称・⾯積、材料・部材の仕様・性能、仕上げ等、建築物の属性情報を併せ持つ建築物情報モデルを構築するもの。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "コンピュータ上に作成した主に三次元の形状情報に加え、室等の名称・⾯積、材料・部材の仕様・性能、仕上げ等、建築物の属性情報を併せ持つ建築物情報モデルを構築するもの。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-7da5841d-fae1-4a9f-8712-8073f4bd0436"
+                  "href": "https://www.mlit.go.jp/plateau/libraries/handbooks/"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.mlit.go.jp/plateau/libraries/handbooks/"
-                    },
-                    "content": [
-                      {
-                        "text": "PLATEAU Handbook #03-1",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "PLATEAU Handbook #03-1",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-BIM-__x30e2___x30c7___x30eb_"
+          "resourceID": "urn:metanorma:doc-part:term-BIM-モデル@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -198,88 +182,74 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-99c7cc7b-eed9-4d3d-b7a7-fbd813111d18@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
                 "content": [
                   {
-                    "text": "BIM ",
+                    "text": "BIM モデル",
                     "type": "text"
                   }
                 ],
                 "type": "strong"
-              },
-              {
-                "content": [
-                  {
-                    "text": "モデル",
-                    "type": "text"
-                  }
-                ],
-                "type": "span"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_69110f17-4cb7-0b32-a400-63d898ed46de@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_69110f17-4cb7-0b32-a400-63d898ed46de"
-                },
-                "content": [
-                  {
-                    "text": "コンピュータ上に作成した三次元の形状情報に加え、室等の名称・⾯積、材料・部材の仕様・性能、仕上げ等の建築物の属性情報を併せ持つ建築物情報モデル。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "コンピュータ上に作成した三次元の形状情報に加え、室等の名称・⾯積、材料・部材の仕様・性能、仕上げ等の建築物の属性情報を併せ持つ建築物情報モデル。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-df0c1b45-e227-46e5-a874-eb23a506bdfc"
+                  "href": "https://www.mlit.go.jp/plateau/libraries/handbooks/"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.mlit.go.jp/plateau/libraries/handbooks/"
-                    },
-                    "content": [
-                      {
-                        "text": "PLATEAU Handbook #03-1",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "PLATEAU Handbook #03-1",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-IFC__xff08_Industry-Foundation-Classes__xff09_"
+          "resourceID": "urn:metanorma:doc-part:term-IFC_Industry-Foundation-Classes_@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -289,11 +259,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-80080f22-756c-4c7c-9ae3-e31d8b54b09b@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -306,76 +276,71 @@
                 "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_f781331e-28f9-a9c0-b0fe-fc608d4bc863@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_a1860ac6-9e3d-8f4a-9d44-b3f8bb89880d"
-                },
-                "content": [
-                  {
-                    "text": "buildingSMART International(以降bSI)が策定した三次元モデルデータ形式。",
-                    "type": "text"
-                  },
-                  {
-                    "type": "linebreak"
-                  },
-                  {
-                    "text": " 2013年にはISO 16739:2013:Ver.4.0.0.0(IFC4)として、国際標準として承認されている。 ",
-                    "type": "text"
-                  },
-                  {
-                    "type": "linebreak"
-                  },
-                  {
-                    "text": " 2018年に改訂され、ISO 16739-1:2018:Ver.4.0.2.1(IFC4 ADD2 TC1)が最新である。当初は、建築分野でのデータ交換を対象にしていたが、2013年にはbSI内にInfrastructure Roomが設置され、⼟⽊分野を対象にした検討が進められている。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "buildingSMART International(以降bSI)が策定した三次元モデルデータ形式。",
+                "type": "text"
+              },
+              {
+                "type": "linebreak"
+              },
+              {
+                "text": " 2013年にはISO 16739:2013:Ver.4.0.0.0(IFC4)として、国際標準として承認されている。",
+                "type": "text"
+              },
+              {
+                "type": "linebreak"
+              },
+              {
+                "text": " 2018年に改訂され、ISO 16739-1:2018:Ver.4.0.2.1(IFC4 ADD2 TC1)が最新である。当初は、建築分野でのデータ交換を対象にしていたが、2013年にはbSI内にInfrastructure Roomが設置され、⼟⽊分野を対象にした検討が進められている。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-7d4c423e-eb1d-45e1-8f54-a092983d2434"
+                  "href": "https://www.mlit.go.jp/plateau/libraries/handbooks/"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.mlit.go.jp/plateau/libraries/handbooks/"
-                    },
-                    "content": [
-                      {
-                        "text": "PLATEAU Handbook #03-1",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "PLATEAU Handbook #03-1",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-Levels-Of-Detail__xff08_LOD__xff09_"
+          "resourceID": "urn:metanorma:doc-part:term-Levels-Of-Detail_LOD_@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -385,11 +350,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-7208b94e-1eb9-4b40-a5f5-817b1feeec62@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -402,62 +367,57 @@
                 "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_317c5b16-df2e-a8ad-a868-9b4c48cf6380@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_317c5b16-df2e-a8ad-a868-9b4c48cf6380"
-                },
-                "content": [
-                  {
-                    "text": "詳細さの度合い（詳細度）であり、CityGMLにおいて定義されている一つのオブジェクトの幾何を、その利用や可視化の目的に応じて、複数の段階に抽象化することを可能とする、マルチスケールなモデリングの仕組みである。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "詳細さの度合い（詳細度）であり、CityGMLにおいて定義されている一つのオブジェクトの幾何を、その利用や可視化の目的に応じて、複数の段階に抽象化することを可能とする、マルチスケールなモデリングの仕組みである。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-195fe848-80ee-4ec5-bb13-b287a93e3ae8"
+                  "href": "https://www.ogc.org/standards/citygml"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.ogc.org/standards/citygml"
-                    },
-                    "content": [
-                      {
-                        "text": "OGC 12-019",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "OGC 12-019",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-__x5fdc___x7528___x30b9___x30ad___x30fc___x30de_"
+          "resourceID": "urn:metanorma:doc-part:term-応用スキーマ@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -467,97 +427,74 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-32d7553a-5ef4-4ab1-821e-85f44b3fb273@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
                 "content": [
                   {
-                    "text": "応用スキ",
-                    "type": "text"
-                  }
-                ],
-                "type": "span"
-              },
-              {
-                "content": [
-                  {
-                    "text": "ー",
+                    "text": "応用スキーマ",
                     "type": "text"
                   }
                 ],
                 "type": "strong"
-              },
-              {
-                "content": [
-                  {
-                    "text": "マ",
-                    "type": "text"
-                  }
-                ],
-                "type": "span"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_323031b0-e07b-a20e-7cab-fba0afefe91d@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_323031b0-e07b-a20e-7cab-fba0afefe91d"
-                },
-                "content": [
-                  {
-                    "text": "一つ又は複数の応用システムによって要求されるデータのための概念スキーマ。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "一つ又は複数の応用システムによって要求されるデータのための概念スキーマ。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-b2fe8cab-a49e-4489-a61b-593849f79b0e"
+                  "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
-                    },
-                    "content": [
-                      {
-                        "text": "JPGIS 2014",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "JPGIS 2014",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-__x6570___x5024___x5730___x5f62___x56f3_"
+          "resourceID": "urn:metanorma:doc-part:term-数値地形図@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -567,11 +504,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-b9852954-2ee4-4ffa-a3ea-86131377b793@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -581,65 +518,60 @@
                     "type": "text"
                   }
                 ],
-                "type": "span"
+                "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_cc97ae23-6eb6-f598-f393-2961e18c5491@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_6f410586-df8b-14a9-bc83-bf7d2edff704"
-                },
-                "content": [
-                  {
-                    "text": "都市、河川、道路、ダム等の計画、管理及び土木工事のために使用できる位置精度を有した地理空間情報及び数値地形図。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "都市、河川、道路、ダム等の計画、管理及び土木工事のために使用できる位置精度を有した地理空間情報及び数値地形図。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-dfdad55f-3f22-4319-99f3-0398d78cb6b4"
+                  "href": "https://www.gsi.go.jp/gijyutukanri/gijyutukanri41018.html"
                 },
                 "content": [
                   {
-                    "text": "［出典: ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.gsi.go.jp/gijyutukanri/gijyutukanri41018.html"
-                    },
-                    "content": [
-                      {
-                        "text": "付録７公共測量標準図式",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "］",
+                    "text": "付録７ 公共測量標準図式",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-__x5730___x7269_"
+          "resourceID": "urn:metanorma:doc-part:term-地物@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -649,11 +581,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-221792e2-1af0-44a0-9487-8147edb01c83@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -663,72 +595,67 @@
                     "type": "text"
                   }
                 ],
-                "type": "span"
+                "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_9e3e3a86-daed-eac5-c60a-593d70f79b1f@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_9e3e3a86-daed-eac5-c60a-593d70f79b1f"
-                },
-                "content": [
-                  {
-                    "text": "現実世界の現象の抽象概念。",
-                    "type": "text"
-                  },
-                  {
-                    "type": "linebreak"
-                  },
-                  {
-                    "text": "地物は型又はインスタンスとして存在できる。地物型又は地物インスタンスはいずれか一方を意味する場合に用いるべきである。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "現実世界の現象の抽象概念。",
+                "type": "text"
+              },
+              {
+                "type": "linebreak"
+              },
+              {
+                "text": "地物は型又はインスタンスとして存在できる。地物型又は地物インスタンスはいずれか一方を意味する場合に用いるべきである。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-3d8aef93-9490-404f-a1c7-fa5762ada3a4"
+                  "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
-                    },
-                    "content": [
-                      {
-                        "text": "JPGIS 2014",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "JPGIS 2014",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-__x5730___x7269___x5c5e___x6027_"
+          "resourceID": "urn:metanorma:doc-part:term-地物属性@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -738,11 +665,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-133d9dd5-f188-4a25-a09e-ec64841135fd@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -752,65 +679,60 @@
                     "type": "text"
                   }
                 ],
-                "type": "span"
+                "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_2c7069d4-e6b1-6795-8dbd-60691735d0df@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_2c7069d4-e6b1-6795-8dbd-60691735d0df"
-                },
-                "content": [
-                  {
-                    "text": "地物の特性。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "地物の特性。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-f8db4929-6c18-4ccb-96b6-862f32af1d7c"
+                  "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
-                    },
-                    "content": [
-                      {
-                        "text": "JPGIS 2014",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "JPGIS 2014",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-__x5730___x7269___x95a2___x9023_"
+          "resourceID": "urn:metanorma:doc-part:term-地物関連@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -820,11 +742,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-47c994f9-e955-4072-b311-565f2e247a58@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -834,65 +756,60 @@
                     "type": "text"
                   }
                 ],
-                "type": "span"
+                "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_a6827bd7-777c-ab40-b1d8-64da544b4b6d@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_a6827bd7-777c-ab40-b1d8-64da544b4b6d"
-                },
-                "content": [
-                  {
-                    "text": "地物間の関係。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "地物間の関係。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-6fafe629-bf35-4711-939b-58ea92a3727b"
+                  "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.gsi.go.jp/GIS/jpgis-downloads.html"
-                    },
-                    "content": [
-                      {
-                        "text": "JPGIS 2014",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "JPGIS 2014",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-__x95a2___x9023___x5f79___x5272_"
+          "resourceID": "urn:metanorma:doc-part:term-関連役割@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -902,11 +819,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-bab2c0b6-6dbd-42c5-97fd-71c5decd3747@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -916,65 +833,60 @@
                     "type": "text"
                   }
                 ],
-                "type": "span"
+                "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_b276c89c-5d79-02e6-d1f9-1ad0572b3369@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_b276c89c-5d79-02e6-d1f9-1ad0572b3369"
-                },
-                "content": [
-                  {
-                    "text": "関連において相手の地物に対する自分の役割を指す。",
-                    "type": "text"
-                  }
-                ],
-                "type": "paragraph"
+                "text": "関連において相手の地物に対する自分の役割を指す。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": ""
+            },
+            "content": [
+              {
+                "text": "（出典： ",
+                "type": "text"
               },
               {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part-unstable:p-ee6cbe61-3a19-45de-9ac7-dd9b3192e55c"
+                  "href": "https://www.gsi.go.jp/GIS/jpgis-rh.html"
                 },
                 "content": [
                   {
-                    "text": "［出典： ",
-                    "type": "text"
-                  },
-                  {
-                    "attrs": {
-                      "href": "https://www.gsi.go.jp/GIS/jpgis-rh.html"
-                    },
-                    "content": [
-                      {
-                        "text": "JPGIS 解説書 1.0",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "external_link"
-                  },
-                  {
-                    "text": "]",
+                    "text": "JPGIS 解説書 1.0",
                     "type": "text"
                   }
                 ],
-                "type": "paragraph"
+                "type": "external_link"
+              },
+              {
+                "text": "）",
+                "type": "text"
               }
             ],
-            "type": "definition"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     },
     {
-      "type": "termWithDefinition",
+      "type": "concept",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:term-__x30d7___x30ed___x30d5___x30a1___x30a4___x30eb_"
+          "resourceID": "urn:metanorma:doc-part:term-プロファイル@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -984,11 +896,11 @@
                 "type": "text"
               }
             ],
-            "type": "termXrefLabel"
+            "type": "termLabel"
           },
           {
             "attrs": {
-              "preferred": true
+              "resourceID": "urn:metanorma:doc-part-unstable:p-29fe2aee-6294-483e-ac03-1ac00b453fca@file:documents/001-v5/document.presentation.xml"
             },
             "content": [
               {
@@ -998,114 +910,76 @@
                     "type": "text"
                   }
                 ],
-                "type": "span"
+                "type": "strong"
               }
             ],
-            "type": "term"
+            "type": "paragraph"
           },
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_5657a866-949b-9f30-e384-70cdd9a4a086@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
+                "text": "1つ以上の基本規格のセット又は基本規格のサブセット及び該当する場合には特定の機能を達成するために必要なそれらの基本規格から選択された条項、クラス、オプション及びパラメータの識別。",
+                "type": "text"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_d970cf68-7224-00d2-9d2c-9ab872adef2b@file:documents/001-v5/document.presentation.xml",
+              "tags": [
+                "note"
+              ]
+            },
+            "content": [
+              {
+                "content": [
+                  {
+                    "text": "注釈1",
+                    "type": "text"
+                  },
+                  {
+                    "content": [
+                      {
+                        "text": ": ",
+                        "type": "text"
+                      }
+                    ],
+                    "type": "span"
+                  }
+                ],
+                "type": "blockLabel"
+              },
+              {
                 "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_5657a866-949b-9f30-e384-70cdd9a4a086"
+                  "resourceID": "urn:metanorma:doc-part:_1fb342aa-989d-c51e-a4ff-f3c872fc2661@file:documents/001-v5/document.presentation.xml"
                 },
                 "content": [
                   {
-                    "text": "1つ以上の基本規格のセット又は基本規格のサブセット及び該当する場合には特定の機能を達成するために必要なそれらの基本規格から選択された条項、クラス、オプション及びパラメータの識別。",
+                    "text": "標準製品仕様書は、i-UR及びCityGMLから3D都市モデルとして必要な地物型等をi-UR及びCityGMLと矛盾なく抽出した、i-UR及びCityGMLのプロファイルである。また、各都市で作成される拡張製品仕様書も、i-UR及びCityGMLのプロファイルでなくてはならない。",
                     "type": "text"
                   }
                 ],
                 "type": "paragraph"
-              },
-              {
-                "attrs": {
-                  "resourceID": "urn:metanorma:doc-part:_d970cf68-7224-00d2-9d2c-9ab872adef2b",
-                  "tags": [
-                    "note"
-                  ]
-                },
-                "content": [
-                  {
-                    "content": [
-                      {
-                        "content": [
-                          {
-                            "text": "注記",
-                            "type": "text"
-                          }
-                        ],
-                        "type": "span"
-                      },
-                      {
-                        "text": "1",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "xrefLabel"
-                  },
-                  {
-                    "content": [
-                      {
-                        "content": [
-                          {
-                            "text": "1.5.12",
-                            "type": "text"
-                          }
-                        ],
-                        "type": "span"
-                      },
-                      {
-                        "content": [
-                          {
-                            "text": "の",
-                            "type": "text"
-                          }
-                        ],
-                        "type": "span"
-                      },
-                      {
-                        "content": [
-                          {
-                            "text": "注記",
-                            "type": "text"
-                          }
-                        ],
-                        "type": "span"
-                      },
-                      {
-                        "text": "1",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "xrefLabel"
-                  },
-                  {
-                    "attrs": {
-                      "resourceID": "urn:metanorma:doc-part:_1fb342aa-989d-c51e-a4ff-f3c872fc2661"
-                    },
-                    "content": [
-                      {
-                        "text": "標準製品仕様書は、i-UR及びCityGMLから3D都市モデルとして必要な地物型等をi-UR及びCityGMLと矛盾なく抽出した、i-UR及びCityGMLのプロファイルである。また、各都市で作成される拡張製品仕様書も、i-UR及びCityGMLのプロファイルでなくてはならない。",
-                        "type": "text"
-                      }
-                    ],
-                    "type": "paragraph"
-                  }
-                ],
-                "type": "admonition"
               }
             ],
-            "type": "definition"
+            "type": "admonition"
           },
           {
+            "attrs": {
+              "resourceID": ""
+            },
             "content": [
               {
-                "text": "［出典： ",
+                "text": "（出典： ",
                 "type": "text"
               },
               {
                 "attrs": {
-                  "href": "urn:metanorma:doc-part:iso_19106_2004"
+                  "href": "urn:metanorma:doc-part:iso_19106_2004@file:documents/001-v5/document.presentation.xml"
                 },
                 "content": [
                   {
@@ -1116,14 +990,14 @@
                 "type": "resource_link"
               },
               {
-                "text": "]",
+                "text": "）",
                 "type": "text"
               }
             ],
-            "type": "termSource"
+            "type": "paragraph"
           }
         ],
-        "type": "termWithDefinition"
+        "type": "concept"
       }
     }
   ]

@@ -1,35 +1,31 @@
 {
-  "title": "9.6.1  XMLSchemaタグの日本語表記",
+  "title": "9.6.1  三次元点群データのファイル仕様",
   "path": "/plateaudocument/toc9/toc9_06/toc9_06_01",
   "content": [
     {
-      "type": "title",
+      "type": "mainTitle",
       "content": {
+        "attrs": {
+          "accentColour": ""
+        },
         "content": [
           {
-            "text": "9.6.1\tXMLSchemaタグの日本語表記",
+            "text": "9.6.1\t三次元点群データのファイル仕様",
             "type": "text"
           }
         ],
-        "type": "title"
+        "type": "mainTitle"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_86cf09f4-6a24-26fd-cbe5-ed852ac9b2db"
+          "resourceID": "urn:metanorma:doc-part:_20ac9554-4b46-7b07-c14d-8ffa083878e5@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
-            "text": "本標準製品仕様書に示す応用スキーマクラス図に示すクラスの名称や属性・関連役割の名称には、CityGML及びi-URのXMLSchemaに定義されたタグを使用している。このタグに対応する日本語表記を別表「応用スキーマとXMLSchemaとの多重度の対応」",
-            "type": "text"
-          },
-          {
-            "type": "linebreak"
-          },
-          {
-            "text": " （https://www.mlit.go.jp/plateau/file/libraries/doc/specification_attachedTable1.xlsx ）に示す。",
+            "text": "使用する三次元点群データの仕様を下表に示す。",
             "type": "text"
           }
         ],
@@ -37,18 +33,349 @@
       }
     },
     {
-      "type": "paragraph",
+      "type": "tableFigure",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_2cfa93c1-ed0a-ef5c-e6e8-dab352d11238"
+          "resourceID": "urn:metanorma:doc-part:_959b150f-3161-ced1-ea63-826e972cb6a3@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
-            "text": "この日本語表記は3D都市モデルの可視化において使用できる。ユースケースによって最適な可視化方法は異なるため、別表の日本語表記の採用は必須ではないが、ユースケースの実現に支障のない範囲でこの日本語表記を採用することが望ましい。",
-            "type": "text"
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_536d871e-99d2-1da2-7601-7a0b432ff567@file:documents/001-v5/document.presentation.xml"
+            },
+            "content": [
+              {
+                "content": [
+                  {
+                    "text": "表",
+                    "type": "text"
+                  }
+                ],
+                "type": "span"
+              },
+              {
+                "text": " 9-2 — 三次元点群データの製品仕様",
+                "type": "text"
+              }
+            ],
+            "type": "figCaption"
+          },
+          {
+            "attrs": {
+              "colWidths": []
+            },
+            "content": [
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_e4e57573-6fce-e77e-af81-28bb2677392c@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "形式",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_ee4f4a6d-6c8a-90be-055e-1e738d9a4ac3@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "LAS（拡張子は.las）又はLASzip（拡張子は.laz）とする。",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_6c3509b5-0604-3adc-dfdf-1770a94253ec@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "ファイルバージョン",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_98bd92bf-289d-8815-fe1f-1c479b337888@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "制限なし",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_fe7e19d6-28ed-0357-e6b7-7c99aaded6f9@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "サイズ",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_7abdae36-50d4-0c32-bffb-64fd2d7b6710@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "制限なし",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_9ba20fa2-e444-f3f0-9406-12fbb8c195b5@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "点密度",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_d538b71c-b6fe-4278-a258-94c464529da0@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "制限なし",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_3f4d9509-4674-4292-b93d-67da7091c23b@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "外部参照ファイルの単位",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_7e5f4a62-5ec4-7f5a-5f2f-6fb689bab6d7@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "対応付ける都市オブジェクトの単位",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              },
+              {
+                "content": [
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_79ac2ff1-5178-091f-5f7b-42bbb555cba1@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "座標参照系",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_header"
+                  },
+                  {
+                    "attrs": {
+                      "background": null,
+                      "colspan": null,
+                      "colwidth": null,
+                      "rowspan": null
+                    },
+                    "content": [
+                      {
+                        "attrs": {
+                          "resourceID": "urn:metanorma:doc-part:_85b0fcc7-f3c1-355a-683f-44ce9c3d21cc@file:documents/001-v5/document.presentation.xml"
+                        },
+                        "content": [
+                          {
+                            "text": "日本測地系2011 における経緯度座標系と東京湾平均海面を基準とする標高の複合座標参照系",
+                            "type": "text"
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "table_cell"
+                  }
+                ],
+                "type": "table_row"
+              }
+            ],
+            "type": "table"
           }
         ],
-        "type": "paragraph"
+        "type": "tableFigure"
       }
     }
   ]

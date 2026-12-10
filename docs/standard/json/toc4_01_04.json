@@ -3,22 +3,25 @@
   "path": "/plateaudocument/toc4/toc4_01/toc4_01_04",
   "content": [
     {
-      "type": "title",
+      "type": "mainTitle",
       "content": {
+        "attrs": {
+          "accentColour": ""
+        },
         "content": [
           {
             "text": "4.1.4\t応用スキーマ文書の読み方",
             "type": "text"
           }
         ],
-        "type": "title"
+        "type": "mainTitle"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_f58065ab-7b73-3899-c824-d733b93b1391"
+          "resourceID": "urn:metanorma:doc-part:_f58065ab-7b73-3899-c824-d733b93b1391@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -33,11 +36,18 @@
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_11c6a034-a738-23c2-87c2-408bf9dc79fd"
+          "resourceID": "urn:metanorma:doc-part:_1a12c728-4ea3-d090-2dba-a2cab51d03a5@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
-            "text": "定義列の説明文には、属性や関連役割の定義説明に加え、該当の属性や関連役割が運用上必須であったり、標準製品仕様で使用しない旨の情報も記載する。標準製品仕様書では使用しない属性及び関連役割は、特段の注意書きが無い限り、拡張製品仕様書で使用できる。",
+            "text": "定義欄の説明文には、属性および関連役割の定義に加え、標準製品仕様書における当該属性または関連役割の運用上の位置付け（必須または不使用）について、原則として記載する。",
+            "type": "text"
+          },
+          {
+            "type": "linebreak"
+          },
+          {
+            "text": "ただし、上位クラスから継承される属性および関連役割については、必要に応じて型の定義欄の説明文に記載する場合がある。",
             "type": "text"
           }
         ],
@@ -48,7 +58,22 @@
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_7f5f4a6c-34cf-abd2-2573-fcb7404064d9"
+          "resourceID": "urn:metanorma:doc-part:_32af2555-0107-3c23-c59d-78e0929ad4a6@file:documents/001-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "また、標準製品仕様書で使用しない属性および関連役割であっても、特段の制限が明記されていない限り、拡張製品仕様書において使用することができる。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_53334c7a-0746-4c4d-3cc9-a4df6857b4c0@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
@@ -63,10 +88,13 @@
       "type": "tableFigure",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_b5848f44-c2b6-830f-385e-900a53446cc3"
+          "resourceID": "urn:metanorma:doc-part:tab-4-5@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_7cedc39e-6305-473b-8f9a-fb70e601eccb@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
                 "content": [
@@ -78,7 +106,7 @@
                 "type": "span"
               },
               {
-                "text": "4-6 — 定義文書の構成",
+                "text": " 4-6 — 定義文書の構成",
                 "type": "text"
               }
             ],
@@ -105,11 +133,11 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_5f11bb30-e85c-67bb-208b-8781c1ce2e97@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "クラスの定義",
+                            "text": "型の定義",
                             "type": "text"
                           }
                         ],
@@ -128,11 +156,18 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_fdce9dd6-e167-d97a-20b5-4853851695f0"
+                          "resourceID": "urn:metanorma:doc-part:_77774b4a-b7a0-ffc2-2c07-edbf3eeabec0@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
                             "text": "クラスの定義を記載。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "上位のクラスから継承する属性や関連役割について、標準製品仕様書が運用上「必須とする」または「使用しない」旨を記載する場合がある。",
                             "type": "text"
                           }
                         ],
@@ -156,7 +191,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_dcad58f9-43d0-166d-5932-f0a40f13131e@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -179,7 +214,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_c968192f-096d-8ab0-0fae-29eee05e9236"
+                          "resourceID": "urn:metanorma:doc-part:_c968192f-096d-8ab0-0fae-29eee05e9236@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -207,7 +242,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_82cf2f64-2c5a-e540-5962-83a36870bc46@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -230,7 +265,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_9f40f352-d2ca-3e8b-2c2d-dc978f7d7897"
+                          "resourceID": "urn:metanorma:doc-part:_9f40f352-d2ca-3e8b-2c2d-dc978f7d7897@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -258,7 +293,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_6f05bc37-36fb-3fde-e199-22a763bf2114@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -286,7 +321,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_16256af4-9f23-8d58-bd9b-d41f7c3cebf8@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -309,7 +344,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_39c5ba12-eb93-6460-f797-e5780850b407@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -332,7 +367,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_e71b4aad-045a-224f-177d-05d2a0b7204f@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -360,7 +395,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_4aa4bb19-a65e-f065-c25b-00ec2d6f9037"
+                          "resourceID": "urn:metanorma:doc-part:_4aa4bb19-a65e-f065-c25b-00ec2d6f9037@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -399,7 +434,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_f423357b-b54c-dedc-9d0d-d40208f178c6"
+                          "resourceID": "urn:metanorma:doc-part:_f423357b-b54c-dedc-9d0d-d40208f178c6@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -422,7 +457,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": ""
+                                  "resourceID": "urn:metanorma:doc-part-unstable:dt-4b9ef843-c34b-4ba4-b756-c19cb5003bb0@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -444,7 +479,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": "urn:metanorma:doc-part:_1222df40-0c07-d927-3959-4c6deae39e41"
+                                  "resourceID": "urn:metanorma:doc-part:_1222df40-0c07-d927-3959-4c6deae39e41@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -470,7 +505,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": ""
+                                  "resourceID": "urn:metanorma:doc-part-unstable:dt-108c4935-5f1c-471a-b407-731a56a5769a@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -492,7 +527,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": "urn:metanorma:doc-part:_e4cd2879-6076-5c6f-3618-092e50987b5b"
+                                  "resourceID": "urn:metanorma:doc-part:_e4cd2879-6076-5c6f-3618-092e50987b5b@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -518,7 +553,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": ""
+                                  "resourceID": "urn:metanorma:doc-part-unstable:dt-e6a6c935-6abd-4ef6-aeb2-aecc30a039a0@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -540,7 +575,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": "urn:metanorma:doc-part:_5695bde1-19f4-fe9f-97b0-44898eac347c"
+                                  "resourceID": "urn:metanorma:doc-part:_5695bde1-19f4-fe9f-97b0-44898eac347c@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -566,7 +601,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": ""
+                                  "resourceID": "urn:metanorma:doc-part-unstable:dt-4e509080-1a67-4826-b1ef-488fdabb82ce@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -588,7 +623,7 @@
                             "content": [
                               {
                                 "attrs": {
-                                  "resourceID": "urn:metanorma:doc-part:_b5fa27c8-ec2c-c247-5330-9aad46619c6c"
+                                  "resourceID": "urn:metanorma:doc-part:_b5fa27c8-ec2c-c247-5330-9aad46619c6c@file:documents/001-v5/document.presentation.xml"
                                 },
                                 "content": [
                                   {
@@ -626,18 +661,25 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_cca4c471-c594-e09c-4260-e3a095281cb8"
+                          "resourceID": "urn:metanorma:doc-part:_409e982d-a242-17ea-d5bd-da0684b86b2d@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "上位クラスに定義され、このクラスが継承する属性の定義。",
+                            "text": "上位クラスに定義され、このクラスが継承する属性の定義を記載する。",
                             "type": "text"
                           },
                           {
                             "type": "linebreak"
                           },
                           {
-                            "text": "運用上必須であったり、標準製品仕様で使用しない場合は、説明を記載する。",
+                            "text": "標準製品仕様書において当該属性を運用上「必須」とする場合、または「使用しない」とする場合は、その旨を原則として記載する。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "ただし、上位クラスから継承される属性については、必要に応じて型の定義欄にその説明を記載する場合がある。",
                             "type": "text"
                           }
                         ],
@@ -661,7 +703,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_59848dda-0edc-2a91-cc0b-a791c7b05762@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -689,7 +731,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_e7b6423e-58fb-286e-4347-8b07ba90eec8@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -712,7 +754,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_28522644-b56a-6657-f351-54d585881463@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -735,7 +777,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_342437ea-5d57-3804-04d8-618d07b73acb@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -763,7 +805,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_52a440c5-356a-d757-40f6-20079a14ea7c"
+                          "resourceID": "urn:metanorma:doc-part:_52a440c5-356a-d757-40f6-20079a14ea7c@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -802,7 +844,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_71111ff7-46c5-e8fa-0a12-c3a2d7b735b5"
+                          "resourceID": "urn:metanorma:doc-part:_71111ff7-46c5-e8fa-0a12-c3a2d7b735b5@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -825,7 +867,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_09055749-cbda-a7b1-abe5-6c45233fd07a"
+                          "resourceID": "urn:metanorma:doc-part:_2d004e6a-0c3a-0344-db98-48724015ef3f@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -836,7 +878,7 @@
                             "type": "linebreak"
                           },
                           {
-                            "text": "運用上必須であったり、標準製品仕様で使用しない場合は、説明を記載する。",
+                            "text": "標準製品仕様書が運用上「必須とする」または「使用しない」とする属性については、その説明を記載する。",
                             "type": "text"
                           }
                         ],
@@ -860,7 +902,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_fa2fd1a3-37c3-4bd9-c036-d5aa1b73f714@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -888,7 +930,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_9c58f894-b708-e17e-6454-ff26bf0152d7@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -911,7 +953,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_b53cf4bf-9af8-e88c-7d17-7d9ad2054078@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -934,7 +976,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_3c25cc71-b53a-a29c-73c7-5107621ed3c9@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -962,7 +1004,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_da7d6ee4-e750-08e2-37a0-e73e13425c22"
+                          "resourceID": "urn:metanorma:doc-part:_da7d6ee4-e750-08e2-37a0-e73e13425c22@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1001,7 +1043,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_1c759e70-cce7-dd03-237f-31aff50fe90d"
+                          "resourceID": "urn:metanorma:doc-part:_1c759e70-cce7-dd03-237f-31aff50fe90d@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1024,18 +1066,25 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_9cb72b00-5c5c-9365-60ba-1553043017f3"
+                          "resourceID": "urn:metanorma:doc-part:_8b30522f-b4f7-0d01-7177-9348a6ecadd3@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "上位クラスに定義され、このクラスが継承する関連役割の定義。",
+                            "text": "上位クラスに定義され、このクラスが継承する関連役割の定義を記載する。",
                             "type": "text"
                           },
                           {
                             "type": "linebreak"
                           },
                           {
-                            "text": "運用上必須であったり、標準製品仕様で使用しない場合は、説明を記載する。",
+                            "text": "標準製品仕様書において当該関連役割を運用上「必須」とする場合、または「使用しない」とする場合は、その旨を原則として記載する。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "ただし、上位クラスから継承される関連役割については、必要に応じて型の定義欄にその説明を記載する場合がある。",
                             "type": "text"
                           }
                         ],
@@ -1059,7 +1108,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_f93a71a9-bcf7-8dcc-03f6-b49a7defa752@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1087,7 +1136,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_5842c4f3-3e60-56d7-5d53-3d55042a9640@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1110,7 +1159,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_a36197c2-c392-573d-20f6-44222657a9f5@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1133,7 +1182,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_732e8969-a209-0acf-487d-83c670db296c@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1161,7 +1210,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_ed286921-b852-9733-e74c-da8d54539862"
+                          "resourceID": "urn:metanorma:doc-part:_ed286921-b852-9733-e74c-da8d54539862@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1200,7 +1249,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_ea2b1849-5dcf-2b27-e956-4fdebffcd24d"
+                          "resourceID": "urn:metanorma:doc-part:_ea2b1849-5dcf-2b27-e956-4fdebffcd24d@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1223,7 +1272,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_9a938c70-ee59-87cf-557b-69836592fda7"
+                          "resourceID": "urn:metanorma:doc-part:_67efa4f0-171f-49cd-6c1c-0f87ae2167f3@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -1234,7 +1283,7 @@
                             "type": "linebreak"
                           },
                           {
-                            "text": "運用上必須であったり、標準製品仕様で使用しない場合は、説明を記載する。",
+                            "text": "標準製品仕様書が運用上「必須とする」または「使用しない」とする関連役割については、その説明を記載する。",
                             "type": "text"
                           }
                         ],
@@ -1257,7 +1306,7 @@
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_a07005e5-a290-2dc8-d110-692e5a2413c7"
+          "resourceID": "urn:metanorma:doc-part:_d0e65cd9-6391-c67b-4bf7-c75810f80c88@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {

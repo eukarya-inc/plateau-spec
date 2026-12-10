@@ -1,0 +1,81 @@
+{
+  "title": "L.3.2  橋梁部分の主題属性",
+  "path": "/plateaudocument02/tocL/tocL_03/_3069fdd5-cbb6-0376-c971-3dbd7f53a4e6",
+  "content": [
+    {
+      "type": "mainTitle",
+      "content": {
+        "attrs": {
+          "accentColour": ""
+        },
+        "content": [
+          {
+            "text": "L.3.2\t橋梁部分の主題属性",
+            "type": "text"
+          }
+        ],
+        "type": "mainTitle"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_19c589e7-d993-813c-e963-054feb3b225f@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "brid:BridgePartは、brid:Bridgeと同様の主題属性をもつことができる。必要に応じてbrid:BridgePartごとに個別の属性をもつ。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_b59a2f80-0fd8-62a9-d1fa-9adf9cef208c@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "brid:BridgePartはデータ品質属性（uro:DataQualityAttribute）をもつことができる。この場合、これを部品とするbrid:Bridgeはデータ品質属性をもたない。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_b39a4d01-6d9e-8f83-e061-4e56316d74e8@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "また、データ品質属性の各属性には、 brid:BridgePartのデータ作成に使用した原典資料の地図情報レベル、その他原典資料の諸元を記述することが基本となる。ただし、uro:geometrySrcDescLod0等のLOD0の幾何オブジェクトについての属性は、このbrid:BridgePartを部品としてもつbrid:BridgeのLOD0の幾何オブジェクトに対応する値を記述する。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_11130e9a-4f9d-10d4-12a8-cfc61c6257a1@file:documents/002-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "なお、brid:Bridgeの部品となる全てのbrid:BridgePartについて、データ品質属性の値が全て等しくなる場合は、brid:Bridgeにデータ品質属性を記述することができる。このとき、部品となる各brid:BridgePartはデータ品質属性をもたない。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    }
+  ]
+}

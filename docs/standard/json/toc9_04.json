@@ -1,28 +1,199 @@
 {
-  "title": "9.4  テクスチャのための標準製品仕様",
+  "title": "9.4  XMLSchemaの多重度と運用上の多重度についての留意事項",
   "path": "/plateaudocument/toc9/toc9_04",
   "content": [
     {
-      "type": "title",
+      "type": "mainTitle",
       "content": {
+        "attrs": {
+          "accentColour": ""
+        },
         "content": [
           {
-            "text": "9.4\tテクスチャのための標準製品仕様",
+            "text": "9.4\tXMLSchemaの多重度と運用上の多重度についての留意事項",
             "type": "text"
           }
         ],
-        "type": "title"
+        "type": "mainTitle"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_075e8786-6d1c-1941-6d43-46d84cf8d6da"
+          "resourceID": "urn:metanorma:doc-part:_751b7e37-8ae9-61a6-1d50-8cd6f74e42b6@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
-            "text": "本項では、建築物の外観（app:Apperance）に使用する画像（テクスチャ）の標準的な仕様を定める。使用する画像の諸元を以下に示す。",
+            "text": "3D都市モデルの符号化仕様として、CityGML及びi-URにおいて策定されたXMLSchemaを採用している。そのため、これらのXMLSchemaに定義されたタグ及びその多重度に従う必要がある。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_16c1cd56-8cb1-5a24-f19d-52d06f439de5@file:documents/001-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "この時、CityGMLは汎用的な利用が想定されていることから、全ての地物あるいは属性に対応するタグの出現回数が、XMLSchema上では全て",
+            "type": "text"
+          },
+          {
+            "content": [
+              {
+                "text": "[0..1]",
+                "type": "text"
+              }
+            ],
+            "type": "code"
+          },
+          {
+            "text": "又は",
+            "type": "text"
+          },
+          {
+            "content": [
+              {
+                "text": "[0..\\*]",
+                "type": "text"
+              }
+            ],
+            "type": "code"
+          },
+          {
+            "text": "というように設定されている。これは、いずれの地物あるいは属性を示すタグがデータ集合に出現してもしなくてもよいことを意味する。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_1ad68fb0-f03f-afc8-1950-04b3682738c3@file:documents/001-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "しかしながら、3D都市モデルの整備や利用を推進するにあたり、その運用上、特定のタグの出現を必須（多重度",
+            "type": "text"
+          },
+          {
+            "content": [
+              {
+                "text": "[1]",
+                "type": "text"
+              }
+            ],
+            "type": "code"
+          },
+          {
+            "text": "）としたり、あるいは出現を禁止（多重度",
+            "type": "text"
+          },
+          {
+            "content": [
+              {
+                "text": "[0]",
+                "type": "text"
+              }
+            ],
+            "type": "code"
+          },
+          {
+            "text": "）としたり、出現回数を制限したい場合がある。例えば、bldg:Building（建築物）のuro:buildingIDAttribute（建築物識別属性）は、XMLSchema上は多重度が",
+            "type": "text"
+          },
+          {
+            "content": [
+              {
+                "text": "[0..*]",
+                "type": "text"
+              }
+            ],
+            "type": "code"
+          },
+          {
+            "text": "となるが、3D都市モデル上で建築物を識別するための情報となるため、多重度を",
+            "type": "text"
+          },
+          {
+            "content": [
+              {
+                "text": "[1]",
+                "type": "text"
+              }
+            ],
+            "type": "code"
+          },
+          {
+            "text": "としたい場合がこれに該当する。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_d7a1b48f-a328-cf4a-5024-cf7333a2cbe6@file:documents/001-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "標準製品仕様に示す応用スキーマ（UMLクラス図及び定義文書）では、3D都市モデルとして必要な",
+            "type": "text"
+          },
+          {
+            "content": [
+              {
+                "text": "運用上の",
+                "type": "text"
+              }
+            ],
+            "type": "underline"
+          },
+          {
+            "text": "多重度を示している。データ製品の実装においては、応用スキーマとの一致（運用上の多重度との一致）が必要となることに留意すること。",
+            "type": "text"
+          }
+        ],
+        "type": "paragraph"
+      }
+    },
+    {
+      "type": "paragraph",
+      "content": {
+        "attrs": {
+          "resourceID": "urn:metanorma:doc-part:_394ad838-5500-e7f8-0ded-70ba4cebb68d@file:documents/001-v5/document.presentation.xml"
+        },
+        "content": [
+          {
+            "text": "なお、応用スキーマの多重度とXMLSchemaに定義された多重度との一覧を別表「応用スキーマとXMLSchemaとの多重度の対応」",
+            "type": "text"
+          },
+          {
+            "type": "linebreak"
+          },
+          {
+            "text": "（  ",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "href": "https://www.mlit.go.jp/plateau/file/libraries/doc/specification_attachedTable1.xlsx"
+            },
+            "type": "external_link"
+          },
+          {
+            "text": " ）に示す。両者に差異がある場合には、併せてその内容を留意事項として示す。",
             "type": "text"
           }
         ],
