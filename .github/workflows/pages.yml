@@ -1,0 +1,84 @@
+name: Deploy Search Page
+
+# The search page in site/, on GitHub Pages, beside the search index it reads.
+# The page reads the index over range requests from its own origin: a release
+# asset cannot be read from a page (it sends no CORS headers), so the index of
+# the search-index-latest release is copied in. It is deployed again whenever
+# Generate Search Index has replaced that release.
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'site/**'
+      - '.github/workflows/pages.yml'
+  workflow_run:
+    workflows:
+      - Generate Search Index
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  # A deploy is not cut off halfway; a later run waits and deploys after it.
+  cancel-in-progress: false
+
+jobs:
+  # Build and deploy are separate jobs: in one job, deploy-pages can list the
+  # run's artifacts before the upload shows up and fail (actions/deploy-pages#451).
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.4.0
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v6.0.0
+
+      - name: Assemble site
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir _site
+          # Generate Search Index deletes the release before it creates it
+          # again: a run started in between waits for the new one.
+          for attempt in 1 2 3 4 5; do
+            gh release download search-index-latest --pattern search-index.mokuji --dir . && break
+            if [ "$attempt" = 5 ]; then exit 1; fi
+            sleep 30
+          done
+          # Named after its content, so that a page or a cache holding one
+          # file never reads ranges of another under the same name.
+          name="search-index-$(sha256sum search-index.mokuji | cut -c1-16).mokuji"
+          mv search-index.mokuji "_site/$name"
+          sed "s|\"./search-index.mokuji\"|\"./$name\"|" site/index.html > _site/index.html
+          grep -q "\"./$name\"" _site/index.html
+          # The outlines, from which the page links a result to its original.
+          for doc in standard procedure; do
+            mkdir "_site/$doc"
+            cp "docs/$doc/index.json" "_site/$doc/"
+          done
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1

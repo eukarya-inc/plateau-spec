@@ -9,6 +9,8 @@ PLATEAU標準製品仕様書・標準作業手順書をMarkdown形式に変換�
 - [3D都市モデル標準製品仕様書](docs/standard/index.md) - [原本](https://www.mlit.go.jp/plateaudocument/)
 - [3D都市モデル標準作業手順書](docs/procedure/index.md) - [原本](https://www.mlit.go.jp/plateaudocument02/)
 
+両仕様書は[検索ページ](https://eukarya-inc.github.io/plateau-spec/)でブラウザから全文検索でき、結果から原本と変換後のMarkdownへ移動できます。`plateaudocsearch` と同じインデックスを、Mokujiの[JavaScriptライブラリ](https://www.npmjs.com/package/mokuji)で読んでいます。
+
 > **注意**: このドキュメントは上記出典から自動変換されたものです。変換処理により原本と異なる場合があります。正確な情報は原本を参照してください。
 
 ## Goライブラリ
@@ -334,6 +336,7 @@ cd ..
 
 - **generate-docs.yml**: ドキュメント生成
 - **generate-search-index.yml**: インデックスを生成
+- **pages.yml**: 検索ページ（`site/`）を、Releaseのインデックスと一緒にGitHub Pagesへデプロイ
 
 生成されたインデックスは [GitHub Release](https://github.com/eukarya-inc/plateau-spec/releases/tag/search-index-latest) からダウンロードできます。
 

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLATEAU仕様書 全文検索</title>
+<meta name="description" content="3D都市モデル標準製品仕様書・標準作業手順書を、ブラウザだけで全文検索します。">
+<style>
+  :root {
+    --ink: #1d2433;
+    --muted: #5d6677;
+    --faint: #8a93a3;
+    --line: #dde2ea;
+    --paper: #f6f7f9;
+    --card: #ffffff;
+    --accent: #1b5fd1;
+    --mark: #fff0a8;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 15px/1.7 system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+  }
+  main { max-width: 820px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 22px; margin: 0 0 6px; letter-spacing: .02em; }
+  .lead { margin: 0 0 28px; color: var(--muted); font-size: 14px; }
+  .lead a { color: inherit; }
+  form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  input[type=search] {
+    flex: 1 1 320px;
+    font: inherit; font-size: 17px;
+    padding: 11px 14px;
+    border: 1px solid var(--line); border-radius: 8px;
+    background: var(--card); color: var(--ink);
+  }
+  input[type=search]:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
+  .types { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--card); }
+  .types label { position: relative; }
+  .types input { position: absolute; opacity: 0; pointer-events: none; }
+  .types span { display: block; padding: 10px 14px; font-size: 14px; color: var(--muted); cursor: pointer; user-select: none; }
+  .types label + label span { border-left: 1px solid var(--line); }
+  .types input:checked + span { background: var(--ink); color: #fff; }
+  .types input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .status { min-height: 1.7em; margin: 14px 2px 10px; color: var(--faint); font-size: 13px; font-variant-numeric: tabular-nums; }
+  .status.error { color: #b3261e; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  li { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; }
+  .head { display: flex; gap: 10px; align-items: baseline; }
+  .doc { flex: none; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+  .title { font-weight: 600; color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+  .title:hover { text-decoration: underline; }
+  .links { margin-left: auto; flex: none; display: flex; gap: 10px; font-size: 12px; }
+  .links a { color: var(--muted); }
+  .links a:hover { color: var(--accent); }
+  .score { flex: none; min-width: 3em; text-align: right; font-size: 12px; color: var(--faint); font-variant-numeric: tabular-nums; }
+  .snippet { margin: 6px 0 0; color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
+  mark { background: var(--mark); color: inherit; border-radius: 2px; padding: 0 1px; }
+  .examples { margin-top: 6px; font-size: 13px; color: var(--faint); }
+  .examples button { font: inherit; color: var(--accent); background: none; border: none; padding: 0 4px; cursor: pointer; }
+  .examples button:hover { text-decoration: underline; }
+  footer { margin-top: 40px; font-size: 12px; color: var(--faint); }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PLATEAU仕様書 全文検索</h1>
+  <p class="lead">
+    <a href="https://github.com/eukarya-inc/plateau-spec">plateau-spec</a> の3D都市モデル標準製品仕様書・標準作業手順書を、節単位で全文検索します。
+    検索はブラウザの中だけで行い、索引ファイルから必要な部分だけを読み込みます。
+  </p>
+
+  <form id="form" role="search">
+    <input id="q" type="search" placeholder="例：建築物 LOD2" autocomplete="off" autofocus aria-label="検索語">
+    <div class="types" role="radiogroup" aria-label="対象">
+      <label><input type="radio" name="type" value="" checked><span>すべて</span></label>
+      <label><input type="radio" name="type" value="standard"><span>製品仕様書</span></label>
+      <label><input type="radio" name="type" value="procedure"><span>作業手順書</span></label>
+    </div>
+  </form>
+  <div class="examples" id="examples">試す：</div>
+
+  <p class="status" id="status" aria-live="polite">索引を開いています…</p>
+  <ol id="results"></ol>
+
+  <footer>
+    索引：<a href="https://github.com/reearth/mokuji">Mokuji</a> 形式（文字bigram・BM25）。
+    原本は国土交通省の<a href="https://www.mlit.go.jp/plateaudocument/">標準製品仕様書</a>・<a href="https://www.mlit.go.jp/plateaudocument02/">標準作業手順書</a>です。変換処理により原本と異なる場合があります。
+  </footer>
+</main>
+
+<script type="module">
+// Pinned to a published version, from the CDN without an integrity check: an
+// import map with integrity would need a hash for each of its seven modules.
+import { MokujiIndex } from "https://cdn.jsdelivr.net/npm/mokuji@0.4.0/dist/index.js";
+
+// The index is laid out by plateaudocsearch (Go): see plateaudocsearch/index.go.
+// Keep these in step with it.
+// The deploy (pages.yml) renames the index after its content and rewrites this
+// URL to match: a page open across a deploy then fails to read the old name,
+// rather than reading the new file at the old file's offsets.
+const INDEX_URL = "./search-index.mokuji";
+const LAYOUT = "1";
+const DOC_TYPE_COLUMN = "doctype";
+const DOC_TYPE_VALUE = { standard: 0, procedure: 1 };
+const DOC_TYPE_LABEL = { standard: "製品仕様書", procedure: "作業手順書" };
+const PAYLOAD_SEP = "\x1f";
+const LIMIT = 20;
+const SNIPPET_CONTEXT = 40;
+const MAX_SNIPPETS = 3;
+const DOCS_URL = "https://github.com/eukarya-inc/plateau-spec/blob/main/docs";
+// The original page of a section is at its outline path: its ancestors' IDs
+// and its own, under the document's base, as specgen fetched it. The outline
+// is each document's index.json, deployed beside this page.
+const ORIGINAL_BASE = { standard: "https://www.mlit.go.jp/plateaudocument", procedure: "https://www.mlit.go.jp/plateaudocument02" };
+
+const $ = (id) => document.getElementById(id);
+const form = $("form"), q = $("q"), status = $("status"), list = $("results");
+
+function setStatus(text, error = false) {
+  status.textContent = text;
+  status.classList.toggle("error", error);
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+}
+
+function formatBytes(n) {
+  return n < 1024 ? `${n} B` : `${(n / 1024).toFixed(1)} KB`;
+}
+
+// Snippets, as plateaudocsearch/snippet.go cuts them: the query's runs of
+// letters and digits, NFKC and lowercased, found in the section's text (stored
+// NFKC), with up to SNIPPET_CONTEXT characters on each side.
+function lowerChars(chars) {
+  // Character by character, so that an index into the result is one into the
+  // input; a character whose lowercase is longer stays as it is. Go maps the
+  // one such letter, İ (U+0130), to i, so only its highlighting can differ.
+  return chars.map((c) => {
+    const l = c.toLowerCase();
+    return [...l].length === 1 ? l : c;
+  });
+}
+
+function queryPieces(query) {
+  return query.normalize("NFKC")
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean)
+    .map((f) => lowerChars([...f]));
+}
+
+function snippets(text, pieces) {
+  if (!pieces.length || !text) return [];
+  const chars = [...text];
+  const lowered = lowerChars(chars);
+  const hits = [];
+  for (const p of pieces) {
+    for (let i = 0; i + p.length <= lowered.length;) {
+      if (p.every((c, k) => lowered[i + k] === c)) {
+        hits.push([i, i + p.length]);
+        i += p.length;
+      } else {
+        i++;
+      }
+    }
+  }
+  if (!hits.length) return [];
+  hits.sort((a, b) => a[0] - b[0]);
+  const merged = [hits[0]];
+  for (const h of hits.slice(1)) {
+    const last = merged[merged.length - 1];
+    if (h[0] <= last[1]) last[1] = Math.max(last[1], h[1]);
+    else merged.push(h);
+  }
+
+  const out = [];
+  for (let i = 0; i < merged.length && out.length < MAX_SNIPPETS;) {
+    const start = Math.max(merged[i][0] - SNIPPET_CONTEXT, 0);
+    const end = Math.min(merged[i][1] + SNIPPET_CONTEXT, chars.length);
+    let j = i;
+    while (j < merged.length && merged[j][1] <= end) j++;
+    let html = start > 0 ? "…" : "";
+    let at = start;
+    for (const [s, e] of merged.slice(i, j)) {
+      html += escapeHtml(chars.slice(at, s).join("")) + "<mark>" + escapeHtml(chars.slice(s, e).join("")) + "</mark>";
+      at = e;
+    }
+    html += escapeHtml(chars.slice(at, end).join("")) + (end < chars.length ? "…" : "");
+    out.push(html);
+    i = j;
+  }
+  return out;
+}
+
+// outlines[docType] maps a section's ID to its outline path, such as
+// ["toc4", "toc4_01", "toc4_01_01"]. Empty until the outlines are loaded, and
+// for good if they cannot be: a result then links to the Markdown only.
+const outlines = { standard: new Map(), procedure: new Map() };
+
+async function loadOutlines() {
+  await Promise.all(Object.keys(outlines).map(async (docType) => {
+    const res = await fetch(`./${docType}/index.json`);
+    if (!res.ok) throw new Error(`${docType}/index.json: ${res.status}`);
+    const walk = (chapters, ancestors) => {
+      for (const ch of chapters ?? []) {
+        const path = [...ancestors, ch.path];
+        outlines[docType].set(ch.path, path);
+        walk(ch.children, path);
+      }
+    };
+    walk((await res.json()).chapters, []);
+  }));
+}
+
+function originalUrl(docType, id) {
+  const path = outlines[docType]?.get(id);
+  if (!path || !ORIGINAL_BASE[docType]) return null;
+  return `${ORIGINAL_BASE[docType]}/${path.map(encodeURIComponent).join("/")}/`;
+}
+
+// The payload's four fields, split as Go's decodePayload does: at the first
+// three separators, so that the text is the rest whatever it holds.
+function decodePayload(payload) {
+  const fields = [];
+  let at = 0;
+  for (let i = 0; i < 3; i++) {
+    const next = payload.indexOf(PAYLOAD_SEP, at);
+    if (next < 0) throw new Error("索引の内容が壊れています");
+    fields.push(payload.slice(at, next));
+    at = next + PAYLOAD_SEP.length;
+  }
+  fields.push(payload.slice(at));
+  return fields;
+}
+
+function render(results, pieces) {
+  list.replaceChildren(...results.map((r) => {
+    const [docType, id, title, text] = decodePayload(r.payload);
+    const li = document.createElement("li");
+    const markdown = `${DOCS_URL}/${docType}/${encodeURIComponent(id)}.md`;
+    const original = originalUrl(docType, id);
+    const link = (href, cls, label) => `<a class="${cls}" href="${escapeHtml(href)}" target="_blank" rel="noopener">${label}</a>`;
+    li.innerHTML =
+      `<div class="head"><span class="doc">${escapeHtml(DOC_TYPE_LABEL[docType] ?? docType)}</span>` +
+      link(original ?? markdown, "title", escapeHtml(title || id)) +
+      `<span class="links">${original ? link(original, "", "原本") + link(markdown, "", "Markdown") : ""}</span>` +
+      `<span class="score">${r.score?.toFixed(2) ?? ""}</span></div>` +
+      snippets(text ?? "", pieces).map((s) => `<p class="snippet">${s}</p>`).join("");
+    return li;
+  }));
+}
+
+let index = null;
+let seq = 0;
+
+async function search() {
+  if (!index) return;
+  const query = q.value.trim();
+  const docType = form.elements.type.value;
+  const params = new URLSearchParams();
+  if (query) params.set("q", query);
+  if (docType) params.set("type", docType);
+  history.replaceState(null, "", params.size ? `?${params}` : location.pathname);
+
+  const mine = ++seq;
+  if (!query) {
+    list.replaceChildren();
+    setStatus("検索語を入力してください。");
+    return;
+  }
+
+  const options = { limit: LIMIT };
+  if (docType) {
+    const types = index.column(DOC_TYPE_COLUMN).values;
+    const want = DOC_TYPE_VALUE[docType];
+    options.filter = (doc) => types[doc] === want;
+  }
+  const before = { ...index.stats };
+  const started = performance.now();
+  try {
+    const found = await index.search(query, options);
+    if (mine !== seq) return;
+    const ms = performance.now() - started;
+    render(found.results, queryPieces(query));
+    const cost = `${index.stats.requests - before.requests} 回の読み込み・${formatBytes(index.stats.bytes - before.bytes)}・${ms.toFixed(0)} ms`;
+    setStatus(found.matched
+      ? `${found.matched} 件の節が一致${found.matched > LIMIT ? `（上位 ${LIMIT} 件を表示）` : ""}　${cost}`
+      : `一致する節はありません　${cost}`);
+  } catch (e) {
+    if (mine !== seq) return;
+    list.replaceChildren();
+    setStatus(`検索に失敗しました：${e.message}（索引が更新されたのかもしれません。再読み込みしてください）`, true);
+  }
+}
+
+let timer;
+q.addEventListener("input", () => {
+  clearTimeout(timer);
+  timer = setTimeout(search, 150);
+});
+form.addEventListener("change", search);
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  clearTimeout(timer);
+  search();
+});
+
+for (const ex of ["建築物 LOD2", "テクスチャ 解像度", "bldg:Building", "品質評価", "道路 交通"]) {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.textContent = ex;
+  b.addEventListener("click", () => { q.value = ex; search(); });
+  $("examples").append(b);
+}
+
+const initial = new URLSearchParams(location.search);
+q.value = initial.get("q") ?? "";
+const initialType = initial.get("type");
+if (initialType in DOC_TYPE_VALUE) form.elements.type.value = initialType;
+
+// Fetched beside the index; results shown before it arrives are drawn again
+// with their links to the originals.
+loadOutlines().then(
+  () => { if (index && q.value.trim()) search(); },
+  (e) => console.warn("原本へのリンクを作れません:", e),
+);
+
+try {
+  const started = performance.now();
+  const opened = await MokujiIndex.open(new URL(INDEX_URL, location.href).href);
+  const layout = opened.generator?.params?.["plateaudocsearch.layout"];
+  if (layout !== LAYOUT || opened.tokenizerId !== "bigram" || !opened.column(DOC_TYPE_COLUMN)) {
+    throw new Error(`このページが読めない形式の索引です（layout ${layout ?? "なし"}）`);
+  }
+  index = opened;
+  setStatus(`索引を開きました（${opened.numDocs} 節・${opened.stats.requests} 回の読み込み・${formatBytes(opened.stats.bytes)}・${(performance.now() - started).toFixed(0)} ms）`);
+  if (q.value) search();
+} catch (e) {
+  setStatus(`索引を開けませんでした：${e.message}`, true);
+}
+</script>
+</body>
+</html>
