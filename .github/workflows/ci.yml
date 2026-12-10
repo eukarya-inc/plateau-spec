@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Generate Docs runs it on the pull request it opens: a pull request opened
+  # with GITHUB_TOKEN starts no pull_request workflow, and main requires these
+  # checks.
+  workflow_dispatch:
 
 jobs:
   test:

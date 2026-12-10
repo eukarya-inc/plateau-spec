@@ -16,6 +16,12 @@ on:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    # The default token only reads: this job pushes a branch, opens a pull
+    # request and starts CI on it.
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4.4.0
@@ -58,6 +64,7 @@ jobs:
           retention-days: 90
 
       - name: Create Pull Request
+        id: pr
         uses: peter-evans/create-pull-request@v7.0.11
         with:
           commit-message: "docs: update generated documentation and search index"
@@ -68,3 +75,12 @@ jobs:
             Document type: ${{ inputs.document_type }}
           branch: docs/update-${{ github.run_id }}
           delete-branch: true
+
+      # A pull request opened with GITHUB_TOKEN starts no workflow, but a
+      # dispatch does: CI's checks then report on the pull request's head.
+      - name: Run CI on the pull request
+        if: steps.pr.outputs.pull-request-operation == 'created' || steps.pr.outputs.pull-request-operation == 'updated'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRANCH: ${{ steps.pr.outputs.pull-request-branch }}
+        run: gh workflow run ci.yml --ref "$BRANCH"
