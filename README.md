@@ -9,7 +9,7 @@ PLATEAU標準製品仕様書・標準作業手順書をMarkdown形式に変換�
 - [3D都市モデル標準製品仕様書](docs/standard/index.md) - [原本](https://www.mlit.go.jp/plateaudocument/)
 - [3D都市モデル標準作業手順書](docs/procedure/index.md) - [原本](https://www.mlit.go.jp/plateaudocument02/)
 
-両仕様書は[検索ページ](https://eukarya-inc.github.io/plateau-spec/)でブラウザから全文検索でき、結果から原本と変換後のMarkdownへ移動できます。`plateaudocsearch` と同じインデックスを、Mokujiの[JavaScriptライブラリ](https://www.npmjs.com/package/mokuji)で読んでいます。
+両仕様書は[検索ページ](https://eukarya-inc.github.io/plateau-spec/)でブラウザから全文検索でき、結果から原本と変換後のMarkdownへ移動できます。`plateaudocsearch` と同じインデックスを、[Mokuji](https://reearth.github.io/mokuji/)の[JavaScriptライブラリ](https://www.npmjs.com/package/mokuji)で読んでいます。
 
 > **注意**: このドキュメントは上記出典から自動変換されたものです。変換処理により原本と異なる場合があります。正確な情報は原本を参照してください。
 
@@ -126,7 +126,7 @@ file, _ := docsFS.Open("procedure/toc2.md")
 
 GitHub Releaseから検索インデックスをダウンロードし、全文検索を提供するGoライブラリです。
 
-インデックスは [Mokuji](https://github.com/reearth/mokuji) 形式の1ファイル（約1.4MB）で、初回にダウンロードしてキャッシュディレクトリに保存し、`Init` 以降はメモリ上に保持します。検索のたびに通信やディスク読み込みは発生しません。
+インデックスは [Mokuji](https://reearth.github.io/mokuji/)（[GitHub](https://github.com/reearth/mokuji)）形式の1ファイル（約1.4MB）で、初回にダウンロードしてキャッシュディレクトリに保存し、`Init` 以降はメモリ上に保持します。検索のたびに通信やディスク読み込みは発生しません。
 
 仕様書の節（`index.json` の全項目）を1件ずつ、その節自身の本文（子の節を含まない）で索引しているため、一致した箇所の節が結果として返ります。日本語は文字bigram、英数字は単語単位で照合し（`LOD2の` のように和文に続く英数字も分けて扱います）、BM25で順位付けします。
 
