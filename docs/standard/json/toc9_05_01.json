@@ -1,28 +1,61 @@
 {
-  "title": "9.5.1  三次元点群データのファイル仕様",
+  "title": "9.5.1  画像の仕様",
   "path": "/plateaudocument/toc9/toc9_05/toc9_05_01",
   "content": [
     {
-      "type": "title",
+      "type": "mainTitle",
       "content": {
+        "attrs": {
+          "accentColour": ""
+        },
         "content": [
           {
-            "text": "9.5.1\t三次元点群データのファイル仕様",
+            "text": "9.5.1\t画像の仕様",
             "type": "text"
           }
         ],
-        "type": "title"
+        "type": "mainTitle"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_a6b97c53-dcc2-7310-d871-6086a79ecf2c"
+          "resourceID": "urn:metanorma:doc-part:_edea04b6-ddcb-1f5b-7b32-22c77c1bebf1@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
-            "text": "使用する三次元点群データの仕様をに示す。",
+            "text": "使用する画像の仕様を",
+            "type": "text"
+          },
+          {
+            "attrs": {
+              "href": "urn:metanorma:doc-part:tab-9-1@file:documents/001-v5/document.presentation.xml"
+            },
+            "content": [
+              {
+                "content": [
+                  {
+                    "content": [
+                      {
+                        "text": "表",
+                        "type": "text"
+                      }
+                    ],
+                    "type": "span"
+                  },
+                  {
+                    "text": " 9-1",
+                    "type": "text"
+                  }
+                ],
+                "type": "span"
+              }
+            ],
+            "type": "resource_link"
+          },
+          {
+            "text": "に示す。",
             "type": "text"
           }
         ],
@@ -33,10 +66,13 @@
       "type": "tableFigure",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_2e9c2583-4c65-02ad-7f93-db09489acd4b"
+          "resourceID": "urn:metanorma:doc-part:tab-9-1@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
+            "attrs": {
+              "resourceID": "urn:metanorma:doc-part:_960b58b8-ec60-cf49-416d-de08bcf5da8b@file:documents/001-v5/document.presentation.xml"
+            },
             "content": [
               {
                 "content": [
@@ -48,7 +84,7 @@
                 "type": "span"
               },
               {
-                "text": "9-2 — 三次元点群データの製品仕様",
+                "text": " 9-1 — 画像の製品仕様",
                 "type": "text"
               }
             ],
@@ -56,7 +92,10 @@
           },
           {
             "attrs": {
-              "colWidths": []
+              "colWidths": [
+                "25%",
+                "75%"
+              ]
             },
             "content": [
               {
@@ -71,7 +110,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_5f588ac1-b94a-2160-1d93-b4adf40ab25d@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -94,11 +133,11 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_70233baf-737b-f10e-c73c-726423940913"
+                          "resourceID": "urn:metanorma:doc-part:_f6bd4745-8dd2-00a1-bbf9-bf433283bcad@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "LAS（拡張子は.las）又はLASzip（拡張子は.laz）とする。",
+                            "text": "JPG（拡張子は.jpg）又はPNG（拡張子は.png）とする。",
                             "type": "text"
                           }
                         ],
@@ -122,58 +161,7 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
-                        },
-                        "content": [
-                          {
-                            "text": "ファイルバージョン",
-                            "type": "text"
-                          }
-                        ],
-                        "type": "paragraph"
-                      }
-                    ],
-                    "type": "table_header"
-                  },
-                  {
-                    "attrs": {
-                      "background": null,
-                      "colspan": null,
-                      "colwidth": null,
-                      "rowspan": null
-                    },
-                    "content": [
-                      {
-                        "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_23362570-1505-b592-06c3-7461c0564197"
-                        },
-                        "content": [
-                          {
-                            "text": "制限なし",
-                            "type": "text"
-                          }
-                        ],
-                        "type": "paragraph"
-                      }
-                    ],
-                    "type": "table_cell"
-                  }
-                ],
-                "type": "table_row"
-              },
-              {
-                "content": [
-                  {
-                    "attrs": {
-                      "background": null,
-                      "colspan": null,
-                      "colwidth": null,
-                      "rowspan": null
-                    },
-                    "content": [
-                      {
-                        "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_2b6d8216-d08c-b2d5-fb52-6cae73acdc6a@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
@@ -196,11 +184,25 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_bc257de4-2783-4d4a-4111-480721d18709"
+                          "resourceID": "urn:metanorma:doc-part:_e05ebd85-b57b-93f4-146a-5d74acc32069@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "制限なし",
+                            "text": "高さ及び幅の各辺長のサイズは2の累乗とし、2048ピクセル以下とすることを基本とする。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "ただし、大規模な建築物等では、各辺を4096ピクセルとすることを可とする。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "高さ及び幅は異なる辺長として良い。",
                             "type": "text"
                           }
                         ],
@@ -224,11 +226,11 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_63a0d4d0-a39b-e347-6044-fbc12d7c9178@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "点密度",
+                            "text": "解像度",
                             "type": "text"
                           }
                         ],
@@ -247,11 +249,18 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_3c9e2d52-67e3-7c28-4499-2c8ab23dbe98"
+                          "resourceID": "urn:metanorma:doc-part:_74755d59-91f4-1f4e-9693-6840b1fd7f3e@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "制限なし",
+                            "text": "解像度は、10㎝/pixel以下を基本とする。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "ただし、ユースケースが必要とする場合は10㎝/pixel以上の高解像画像を用いることを可能とするが、高解像画像を広域に用いた場合に描画負荷が大きいことに留意する。",
                             "type": "text"
                           }
                         ],
@@ -275,11 +284,11 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_7b9ecf15-83cf-9bfb-1b49-5205e8ecdba0@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "外部参照ファイルの単位",
+                            "text": "ファイル単位",
                             "type": "text"
                           }
                         ],
@@ -298,11 +307,25 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_bd551e9e-4123-08c6-9092-c98b750e3223"
+                          "resourceID": "urn:metanorma:doc-part:_730d315f-edc0-e6d3-5e27-13c03193f46e@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "対応付ける都市オブジェクトの単位",
+                            "text": "パフォーマンスの観点から複数の地物のテクスチャを1つの画像ファイルにまとめること（アトラス化）を推奨する。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "アトラス化の単位は、1つのCityGMLファイルを上限とする。画像サイズは一辺2048ピクセル以下（辺長サイズは2の累乗）を基本とし、一辺4096ピクセルを上限とする。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "ただし、大規模な地物などで1つあたりのテクスチャサイズが画像サイズの上限（一辺4096ピクセル）を超える場合は、画像ファイルを分割してもよい。",
                             "type": "text"
                           }
                         ],
@@ -326,11 +349,11 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": ""
+                          "resourceID": "urn:metanorma:doc-part:_86527ce4-06c3-e235-44b7-9a4e5d61b3ea@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "座標参照系",
+                            "text": "背景色",
                             "type": "text"
                           }
                         ],
@@ -349,11 +372,18 @@
                     "content": [
                       {
                         "attrs": {
-                          "resourceID": "urn:metanorma:doc-part:_7cd0674b-387a-bb14-c8d7-b6131a02c70d"
+                          "resourceID": "urn:metanorma:doc-part:_f1f00fce-dd11-3f27-bfdb-c66ab0951978@file:documents/001-v5/document.presentation.xml"
                         },
                         "content": [
                           {
-                            "text": "日本測地系2011 における経緯度座標系と東京湾平均海面を基準とする標高の複合座標参照系",
+                            "text": "背景色は、黒（R,G,B:0,0,0）を基本とする。",
+                            "type": "text"
+                          },
+                          {
+                            "type": "linebreak"
+                          },
+                          {
+                            "text": "ただし、建築物モデルの色調との調和を考慮し、灰色（R,G,B：90,90,90等）を設定してよい。",
                             "type": "text"
                           }
                         ],

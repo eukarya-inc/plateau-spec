@@ -1,8 +1,6 @@
 # P.4 ノードとなる地物型
 
-## P.4 ノードとなる地物型
-
-地下埋設物のネットワークのノードとなる地物型には、uro:UtilityNodeとこれを格納するuro:UtilityNodeContainerがある。
+P.4	ノードとなる地物型地下埋設物のネットワークのノードとなる地物型には、uro:UtilityNodeとこれを格納するuro:UtilityNodeContainerがある。
 
 uro:UtilityNodeを継承するuro:Appurtenanceは弁栓類等の設備を表現する。属性previousLinkは、このノードにつながる0個以上複数個のリンク（管路又はケーブル）の識別子であり、属性nextLinkは、このノードの先にある0個以上複数個のリンクと後となるリンク（管路又はケーブル）の識別子である。このようなノードとリンクとの関係を属性としてもつことで、地下埋設物のネットワークを意味的にも表現できる。このとき使用する識別子は、都市設備の位置や識別に関するデータ型であるuro:frnFacilityIdAttributeの属性idの値とする。
 

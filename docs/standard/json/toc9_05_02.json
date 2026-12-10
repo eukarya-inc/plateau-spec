@@ -1,28 +1,31 @@
 {
-  "title": "9.5.2  三次元点群データの実装仕様",
+  "title": "9.5.2  テクスチャの実装仕様",
   "path": "/plateaudocument/toc9/toc9_05/toc9_05_02",
   "content": [
     {
-      "type": "title",
+      "type": "mainTitle",
       "content": {
+        "attrs": {
+          "accentColour": ""
+        },
         "content": [
           {
-            "text": "9.5.2\t三次元点群データの実装仕様",
+            "text": "9.5.2\tテクスチャの実装仕様",
             "type": "text"
           }
         ],
-        "type": "title"
+        "type": "mainTitle"
       }
     },
     {
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_d7c5cda9-eade-3536-e94c-e66d1c8ff4a1"
+          "resourceID": "urn:metanorma:doc-part:_a4584445-9948-8620-777b-011c4fe58fef@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
-            "text": "ポイントクラウドモデルは、主に三次元点群データとして使用するファイルへの参照又は三次元点群データの座標値、三次元点群データの仕様に関する情報で構成する。",
+            "text": "地物の外観に画像を貼る場合は、アピアランスモデル（app:Appearance）を使用する。アピアランスモデルは、テクスチャとして使用する画像への参照、地物に貼り付けたい画像の部分を切り出すための画像上の座標、切り出した画像の貼り付けたい地物の面への参照により構成する。",
             "type": "text"
           }
         ],
@@ -33,11 +36,11 @@
       "type": "paragraph",
       "content": {
         "attrs": {
-          "resourceID": "urn:metanorma:doc-part:_3ba750e9-c400-dcea-8688-2144dc0e6228"
+          "resourceID": "urn:metanorma:doc-part:_5b5e92d4-5a7a-494a-d7c8-2cd06224591f@file:documents/001-v5/document.presentation.xml"
         },
         "content": [
           {
-            "text": "三次元点群データへの参照は、相対パスを使用する。ポイントクラウドの座標値の指定は、「日本測地系2011」における経緯度座標系と東京湾平均海面を基準とする標高の複合座標参照系（EPSG:6697）を用い、gml:MultiPointにて記述する。",
+            "text": "画像への参照及び貼り付けたい地物の面への参照は、相対パスを使用する。画像上の座標値の指定は、UV座標を用いる。UV座標とは、横方向をU軸、縦方向をV軸とする2次元の直交座標系に基づく座標であり、その座標値は、左下を原点（0.0,0.0）、右上を（1.0,1.0）とする0から1までの小数値で表現される。",
             "type": "text"
           }
         ],

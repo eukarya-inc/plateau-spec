@@ -1,8 +1,6 @@
 # M.3 tun:TunnelPart
 
-## M.3 tun:TunnelPart
-
-tun:TunnelPartは、トンネルの一部であり、一つのトンネルを複数の部分として分けて記述するために用いる。一つのトンネルを複数の部分に分けて記述する場合とは、以下をいう。
+M.3	tun:TunnelParttun:TunnelPartは、トンネルの一部であり、一つのトンネルを複数の部分として分けて記述するために用いる。一つのトンネルを複数の部分に分けて記述する場合とは、以下をいう。
 
 - LOD1において、より実際の形状に近い表現を行う場合。
 - LOD2以上において、多連形のトンネルを一つのtun:Tunnelとして表現する場合に必須とする。
@@ -12,12 +10,8 @@ tun:TunnelPartは、トンネルの一部であり、一つのトンネルを複
 
 トンネルモデル（LOD1）でtun:TunnelPartを使用する場合は、任意に区切った区間内でのトンネルの最高高さと最低高さを表現したモデルとなる。
 
-## M.3.1 トンネル部分の空間属性
-
-tun:TunnelPartの空間属性は、tun:Tunnelの空間属性の取得方法と同じである。
+M.3.1	トンネル部分の空間属性tun:TunnelPartの空間属性は、tun:Tunnelの空間属性の取得方法と同じである。
 なお、連続するtun:TunnelPartの境界面は、tun:ClosureSurfaceとなる。
 
-## M.3.2 トンネル部分の主題属性
-
-tun:TunnelPartは、tun:Tunnelと同様の主題属性をもつことができる。必要に応じてtun:TunnelPartごとに個別の属性をもつ。
+M.3.2	トンネル部分の主題属性tun:TunnelPartは、tun:Tunnelと同様の主題属性をもつことができる。必要に応じてtun:TunnelPartごとに個別の属性をもつ。
 
